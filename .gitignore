@@ -1,0 +1,3 @@
+# Upload credentials must stay outside this repository.
+/github_keys/
+/private_keys/

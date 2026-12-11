@@ -1,0 +1,6 @@
+{
+  "archive": "data/stage3_original_indices.tar.gz",
+  "bytes": 17359160,
+  "sha256": "300cadfb19d607a982d3aa56ff30da412ababfb68eca8d1d5491fb6100386974",
+  "description": "Original dataset indices and completion/summary metadata, preserved without rewriting any paths"
+}

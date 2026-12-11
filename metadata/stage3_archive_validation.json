@@ -1,0 +1,23 @@
+[
+  {
+    "split": "train",
+    "scenes": 85109,
+    "label_files": 85109,
+    "all_indexed_labels_present": true,
+    "archive_sha256": "5ee5febd8d848ff0780588c10a6054fe3cbdceb4fc127f3642b7b1b5fcd778e6"
+  },
+  {
+    "split": "val",
+    "scenes": 18179,
+    "label_files": 18179,
+    "all_indexed_labels_present": true,
+    "archive_sha256": "b475ae8c0fa24b9285af68e2d02e0f5cc8cfb15ff2d4c99118bbc7d37a43dcbe"
+  },
+  {
+    "split": "test",
+    "scenes": 12146,
+    "label_files": 12146,
+    "all_indexed_labels_present": true,
+    "archive_sha256": "3a4ab330eae8cfe0af42bc86e40c5822961c4009f66a3537b7051e636f4233dc"
+  }
+]

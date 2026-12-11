@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "scope": "Complete final Stage-3 train/val/test text indices and grounding labels; no raw NAVSIM or generation intermediates in these archives",
+  "source_dataset": "/mnt/zhaozc_workspace/project/LQH/Driv-calude_data/DrivoR-main/outputs/stage3_instance_full",
+  "splits": [
+    {
+      "split": "train",
+      "scenes": 85109,
+      "grounding_files": 85109,
+      "archive": "data/stage3_train.tar.gz",
+      "bytes": 170048028,
+      "sha256": "5ee5febd8d848ff0780588c10a6054fe3cbdceb4fc127f3642b7b1b5fcd778e6",
+      "source_index_sha256": "011fc77070150367a4455e60693150fdbf563274cdf370294c238c7484f52622"
+    },
+    {
+      "split": "val",
+      "scenes": 18179,
+      "grounding_files": 18179,
+      "archive": "data/stage3_val.tar.gz",
+      "bytes": 38437846,
+      "sha256": "b475ae8c0fa24b9285af68e2d02e0f5cc8cfb15ff2d4c99118bbc7d37a43dcbe",
+      "source_index_sha256": "74ae39aed1d902cb01dd26ab9574fe53c476cb71c81396a00ad188433b937ab2"
+    },
+    {
+      "split": "test",
+      "scenes": 12146,
+      "grounding_files": 12146,
+      "archive": "data/stage3_test.tar.gz",
+      "bytes": 25150944,
+      "sha256": "3a4ab330eae8cfe0af42bc86e40c5822961c4009f66a3537b7051e636f4233dc",
+      "source_index_sha256": "dc05fb343a1618de0bceb49ddbb3ec0e30948ef64dd368f11e646d42fd7fc9a6"
+    }
+  ]
+}

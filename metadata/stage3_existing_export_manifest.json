@@ -1,0 +1,53 @@
+{
+  "complete": true,
+  "source_project": "/mnt/zhaozc_workspace/project/LQH/Drivor-Steervit-new-data-noregister",
+  "source_commit": "b678fdf072b117a2be82e9e9882ea6888c792d95",
+  "source_dataset": "/mnt/zhaozc_workspace/project/LQH/Driv-calude_data/DrivoR-main/outputs/stage3_instance_full",
+  "splits": [
+    {
+      "split": "train",
+      "scenes": 85109,
+      "grounding_files": 85109,
+      "archive": "data/stage3_train.tar.gz",
+      "bytes": 170048028,
+      "sha256": "5ee5febd8d848ff0780588c10a6054fe3cbdceb4fc127f3642b7b1b5fcd778e6",
+      "source_index_sha256": "011fc77070150367a4455e60693150fdbf563274cdf370294c238c7484f52622"
+    },
+    {
+      "split": "val",
+      "scenes": 18179,
+      "grounding_files": 18179,
+      "archive": "data/stage3_val.tar.gz",
+      "bytes": 38437846,
+      "sha256": "b475ae8c0fa24b9285af68e2d02e0f5cc8cfb15ff2d4c99118bbc7d37a43dcbe",
+      "source_index_sha256": "74ae39aed1d902cb01dd26ab9574fe53c476cb71c81396a00ad188433b937ab2"
+    },
+    {
+      "split": "test",
+      "scenes": 12146,
+      "grounding_files": 12146,
+      "archive": "data/stage3_test.tar.gz",
+      "bytes": 25150944,
+      "sha256": "3a4ab330eae8cfe0af42bc86e40c5822961c4009f66a3537b7051e636f4233dc",
+      "source_index_sha256": "dc05fb343a1618de0bceb49ddbb3ec0e30948ef64dd368f11e646d42fd7fc9a6"
+    }
+  ],
+  "checkpoint": {
+    "path": "checkpoints/langinst_noreg_h8_16gpu_40ep/12.07_10.33/lightning_logs/version_0/checkpoints/epoch=21-step=8866.ckpt",
+    "epoch": 21,
+    "global_step": 8866,
+    "bytes": 852613536,
+    "sha256": "13f4c25c23834c9e5838663dbaa8630a4387f562b4caa3f3f8824eec8cb3ebf3",
+    "pdms_percent": 93.91530922927296
+  },
+  "training_config": {
+    "path": "checkpoints/langinst_noreg_h8_16gpu_40ep/12.07_10.33/code/hydra/config.yaml",
+    "sha256": "0c3145296e68d6588b6299515b4ff3844f0faca978d7b0d23edd79d3303c4f77"
+  },
+  "excluded": [
+    "Original NAVSIM sensor images, logs and maps",
+    "Data generation intermediates and launcher logs",
+    "Other training checkpoints"
+  ],
+  "pdm_metric_cache_manifest": "metadata/pdm_metric_cache_manifest.json"
+}

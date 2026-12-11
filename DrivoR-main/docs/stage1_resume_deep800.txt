@@ -1,0 +1,31 @@
+第一阶段全量数据续跑：保留原 OUTPUT_DIR，DEEP_SCENES 从 80 调整为 800。
+
+2026-11-09 核对：8 个分片的生成配置相同，唯一差异是 deep_scenes 80 -> 800。
+原脚本将此变化误当作生成配置变化，抛出 Shard configuration changed。
+现启动脚本会先检查全部分片，仅允许 deep_scenes 变化；旧配置和完成标记会备份到
+OUTPUT_DIR/validation_setting_updates/<唯一ID>/，旧完成标记失效，工作进程重新校验。
+文本生成脚本、提示词、GT、mask 和文本缓存内容均不修改。
+真正的生成配置变化（如提示词、seed、分片数、数据划分）仍会拒绝复用。
+
+DEEP_SCENES=800 指每个 rank 深入重算投影及 mask 的校验数量，8 卡最多 6400 个场景；
+不足 800 时检查该 rank 的全部场景。它不控制生成数据量。
+SCENES_PER_RANK=0 才是每个分片全量生成。
+扩大校验数量会增加校验耗时；基础校验仍遍历全部记录。
+
+已完成检查：启动脚本 bash 语法、8 个真实分片只读预检查、8 份文本缓存 pipeline 哈希兼容性；
+临时目录验证只读模式、拒绝 9 种生成参数变化且不提前写入、80->800 更新、配置备份、
+旧完成标记失效、文本内容不变及重复运行幂等。
+尚未在此执行完整 8 卡生成或校验；下列命令由用户在 DLC 运行。
+
+bash -lc '
+set -euo pipefail
+cd /mnt/zhaozc_workspace/project/LQH/Driv-calude_data/DrivoR-main
+NPROC_PER_NODE=8 \
+SCENES_PER_RANK=0 \
+DEEP_SCENES=800 \
+SPLIT=navtrain \
+SUBSET=train \
+DATA_ROOT=/mnt/zhaozc_workspace/project/LQH/DrivoR-main-copy/dataset \
+OUTPUT_DIR=/mnt/zhaozc_workspace/project/LQH/Driv-calude_data/DrivoR-main/outputs/stage1_navtrain_8gpu_full \
+bash scripts/data_generation/run_stage1_data_8gpu_dlc.sh
+'

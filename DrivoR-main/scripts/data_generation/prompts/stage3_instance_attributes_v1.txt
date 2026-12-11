@@ -1,0 +1,14 @@
+This image is a crop from the {camera_name} camera of a self-driving car.
+The crop is centred on one {category_word}. Answer only about that {category_word}.
+
+Return JSON only, no markdown:
+{"visible": true, "color": "...", "type": "..."}
+
+visible: true if the {category_word} at the centre of the crop is clearly visible;
+false if it is hidden behind something, cut off, or not there.
+color: the main colour of the {category_word} (for a pedestrian or cyclist: the main
+clothing colour), exactly one of: white, black, gray, silver, red, blue, green, yellow,
+orange, brown, beige, unknown.
+type: exactly one of: car, SUV, van, pickup truck, truck, bus, motorcycle, bicycle,
+pedestrian, traffic cone, unknown.
+Use "unknown" when you are not sure.
