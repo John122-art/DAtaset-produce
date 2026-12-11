@@ -1,0 +1,2957 @@
+{
+  "complete": true,
+  "source": "/mnt/workspace/project/LQH/Driv-calude_data/DrivoR-main/outputs",
+  "external_symlinks_followed": false,
+  "files": 2101091,
+  "directories": 109297,
+  "symlinks": 2,
+  "source_bytes": 54176012019,
+  "units": [
+    {
+      "unit": "data_pilot_20261107",
+      "files": 247,
+      "directories": 13,
+      "symlinks": 0,
+      "source_bytes": 57805563,
+      "archives": [
+        {
+          "path": "data/generated_outputs/data_pilot_20261107--0001.tar.gz",
+          "bytes": 53990591,
+          "sha256": "ed3bbe0061f9a9d1f7f656add7f1dedb48e8b923f69f636b0a54a577db965f97",
+          "manifest": "metadata/output_files/data_pilot_20261107--0001.jsonl.gz",
+          "manifest_sha256": "62a243dff614d2a653ef7181d2b905504388f06cc01933179785351c77a6bba8",
+          "entries": 260,
+          "source_bytes": 57805563
+        }
+      ],
+      "paths_sha256": "f4005f929b1788389e5d14c0c16bc2b7a3924cf0d2d4b4af523e31719b580e1d"
+    },
+    {
+      "unit": "navigation_prompt_20261107",
+      "files": 32,
+      "directories": 9,
+      "symlinks": 0,
+      "source_bytes": 5896016,
+      "archives": [
+        {
+          "path": "data/generated_outputs/navigation_prompt_20261107--0001.tar.gz",
+          "bytes": 5634561,
+          "sha256": "55eca7e037a323eca70050e67e959991e0f9c127660adf3429d57f8321f885f2",
+          "manifest": "metadata/output_files/navigation_prompt_20261107--0001.jsonl.gz",
+          "manifest_sha256": "67a046ea9268fe3809ae0584855993b01ff086939d139bfe840db0ca8d3799cf",
+          "entries": 41,
+          "source_bytes": 5896016
+        }
+      ],
+      "paths_sha256": "040ffe0cc2896ebd971c806d66e1bc703cf06d09a79087450d577ef9505c5d69"
+    },
+    {
+      "unit": "scene_path_prompt_20261107",
+      "files": 15,
+      "directories": 5,
+      "symlinks": 0,
+      "source_bytes": 1004544,
+      "archives": [
+        {
+          "path": "data/generated_outputs/scene_path_prompt_20261107--0001.tar.gz",
+          "bytes": 945533,
+          "sha256": "bc61060ffb11bd666d9db746b67409e762a03f8b0e7afa8703841832ffed0430",
+          "manifest": "metadata/output_files/scene_path_prompt_20261107--0001.jsonl.gz",
+          "manifest_sha256": "74dd0403ff6e6ba0c36572cbc95b589e804c8b77c94fe59c8d0bc532a3c439f4",
+          "entries": 20,
+          "source_bytes": 1004544
+        }
+      ],
+      "paths_sha256": "cf7b4ac6c004134db776e52ebc73dbf55fb30db71f8ecf8b04f9144b97de36d2"
+    },
+    {
+      "unit": "scene_path_prompt_20261107_v2",
+      "files": 11,
+      "directories": 4,
+      "symlinks": 0,
+      "source_bytes": 974443,
+      "archives": [
+        {
+          "path": "data/generated_outputs/scene_path_prompt_20261107_v2--0001.tar.gz",
+          "bytes": 940605,
+          "sha256": "0fe4e50638f8df74dcb3474d5afbf59018e0d03ce7dd70c9a78479c72181c532",
+          "manifest": "metadata/output_files/scene_path_prompt_20261107_v2--0001.jsonl.gz",
+          "manifest_sha256": "add1de6413ed4b63097b30ec87830fb6d24acdf9b0d048b7cbf6e614c6a3c8b9",
+          "entries": 15,
+          "source_bytes": 974443
+        }
+      ],
+      "paths_sha256": "88802f663dbdae3dbcd13d4d266ba9088c17bd84f63b1121ec9762b1118eef94"
+    },
+    {
+      "unit": "scene_path_prompt_20261107_v3",
+      "files": 16,
+      "directories": 5,
+      "symlinks": 0,
+      "source_bytes": 1074874,
+      "archives": [
+        {
+          "path": "data/generated_outputs/scene_path_prompt_20261107_v3--0001.tar.gz",
+          "bytes": 955215,
+          "sha256": "65fb3add2c00c4f1515abc38777281110915a9b211b9017fc614d92b1492efd3",
+          "manifest": "metadata/output_files/scene_path_prompt_20261107_v3--0001.jsonl.gz",
+          "manifest_sha256": "e9ea7b8240954aa609a26ba3fc7b42c39933f93bd71d6ad3417b0a383e78825d",
+          "entries": 21,
+          "source_bytes": 1074874
+        }
+      ],
+      "paths_sha256": "403cfd664255e818bd81dd0545640402d8e278d6da20fe4398e2feae3ad393e9"
+    },
+    {
+      "unit": "stage1_dlc_smoke_20261107",
+      "files": 24,
+      "directories": 14,
+      "symlinks": 0,
+      "source_bytes": 124821,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_dlc_smoke_20261107--0001.tar.gz",
+          "bytes": 33304,
+          "sha256": "4d7bd7707f0d1ee6d4ed92584cf218cf0cfc724d11cc92eddf16f99235e626be",
+          "manifest": "metadata/output_files/stage1_dlc_smoke_20261107--0001.jsonl.gz",
+          "manifest_sha256": "4b66e18767419b4e01aba34836f2f05b25e7df044849f900368b016cf3b8b70b",
+          "entries": 38,
+          "source_bytes": 124821
+        }
+      ],
+      "paths_sha256": "f6835bb8d5ddcdf8f17d869bb53ddb38d2c162824c486bd7f251e6af156d5fd4"
+    },
+    {
+      "unit": "stage1_dlc_verified_20261107",
+      "files": 29,
+      "directories": 17,
+      "symlinks": 0,
+      "source_bytes": 132445,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_dlc_verified_20261107--0001.tar.gz",
+          "bytes": 35309,
+          "sha256": "95e787f40cdc3aea67768429e1410b0996819dbe7e4cf162ddb10d2f17d01575",
+          "manifest": "metadata/output_files/stage1_dlc_verified_20261107--0001.jsonl.gz",
+          "manifest_sha256": "eee2f85aab54135996dd65dd55f84ec7ccccdac16d89249107c8c31155fb507b",
+          "entries": 46,
+          "source_bytes": 132445
+        }
+      ],
+      "paths_sha256": "4e2114b26a3a841ee47177a290fa07e9385840198950f012038fd99996d4c1ae"
+    },
+    {
+      "unit": "stage1_grounding_fix_trial",
+      "files": 403,
+      "directories": 3,
+      "symlinks": 0,
+      "source_bytes": 2832052,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_trial--0001.tar.gz",
+          "bytes": 727784,
+          "sha256": "d627e5fcbeb56239f0767f275353a22086af4f3a2d87580f267e22391e8aea66",
+          "manifest": "metadata/output_files/stage1_grounding_fix_trial--0001.jsonl.gz",
+          "manifest_sha256": "ddac2a26fa5afac89baa0ffcc93cbba8ddbfdd5fa08ffd8dfab9e01162146f60",
+          "entries": 406,
+          "source_bytes": 2832052
+        }
+      ],
+      "paths_sha256": "b7f1b0f3d03c4f72c868f6aeccdacb3929da846e5d627b1a26753a14f1958352"
+    },
+    {
+      "unit": "stage1_grounding_fix_v1",
+      "files": 135055,
+      "directories": 3,
+      "symlinks": 0,
+      "source_bytes": 879749540,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0001.tar.gz",
+          "bytes": 28294108,
+          "sha256": "2cf2d81a73cbebd9856aa44ef9c5c40f7678bda33b19975bd36d215e8764f62f",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0001.jsonl.gz",
+          "manifest_sha256": "fe57ad322af2e15140912d0d8b87b844023780231d6f283a4e17cf306f84471e",
+          "entries": 20000,
+          "source_bytes": 70247026
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0002.tar.gz",
+          "bytes": 27347197,
+          "sha256": "1c3946cbb8e8b102937c41d120c715acd5b5795fd5518daf975b1e1bae6d77d1",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0002.jsonl.gz",
+          "manifest_sha256": "e0ba958ac424130e2e70aea5535a88ffa9b64ec1a035fe156e0ceb0108834379",
+          "entries": 20000,
+          "source_bytes": 66805398
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0003.tar.gz",
+          "bytes": 27366130,
+          "sha256": "356d5d2a61328d87770832d7ff44d72eb7ff15b2c721d4b8421ea6b88f3a0fd1",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0003.jsonl.gz",
+          "manifest_sha256": "b3ac178b1153b6db1fa0f55ba734c2063295521603ab8f026678687b9e3fd8b6",
+          "entries": 20000,
+          "source_bytes": 66833486
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0004.tar.gz",
+          "bytes": 34844623,
+          "sha256": "31b36d616865c7be5fd795b07dcb26faf738aabc368f1cfa0f72ba38f8c34862",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0004.jsonl.gz",
+          "manifest_sha256": "6a4cd745b2f80564aaf40da8ae68ed23057534fa7746babe0815752a137e9281",
+          "entries": 20000,
+          "source_bytes": 144709638
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0005.tar.gz",
+          "bytes": 39635381,
+          "sha256": "850b51039e4f10fc9e94f8d66bdff01dacaaf2349916e35e2d171f93c28885bd",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0005.jsonl.gz",
+          "manifest_sha256": "cfccb7948773dedefabb91b31d1eba83f8b942099a96b154de169b61a5addd3b",
+          "entries": 20000,
+          "source_bytes": 192948257
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0006.tar.gz",
+          "bytes": 39606424,
+          "sha256": "d3509f44d334f48bbc34fd509136e1a8a92b0b019c97812f06f2e0adddf2b49d",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0006.jsonl.gz",
+          "manifest_sha256": "3f8afbc8762ca816a7a2dcc370c440d1680a52b515d88f218cf8b6518d2c7826",
+          "entries": 20000,
+          "source_bytes": 192790024
+        },
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1--0007.tar.gz",
+          "bytes": 29870815,
+          "sha256": "d00254b8e8d8bae355e9d9b5976b16de03b429d0e021bb0e590ac3e41d8814f2",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1--0007.jsonl.gz",
+          "manifest_sha256": "22cf7aef402bcd8b0a638ad7c16b4a5cbfcf72dc39730d218e448f5994ed67a0",
+          "entries": 15058,
+          "source_bytes": 145415711
+        }
+      ],
+      "paths_sha256": "0124c2e5740e9bafdcd1ff8f0e6cfe000ce786da7e7cdbb5648d6b3f6d811e57"
+    },
+    {
+      "unit": "stage1_grounding_fix_v1.log",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 941,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_grounding_fix_v1.log--0001.tar.gz",
+          "bytes": 733,
+          "sha256": "072c50106d182d88b4f6f57663e0135805723441cd0b64f261393ce6cfb6539e",
+          "manifest": "metadata/output_files/stage1_grounding_fix_v1.log--0001.jsonl.gz",
+          "manifest_sha256": "ea37d904b234d1695511f4e805011a798276578515ecf6518c0e53074d89ef10",
+          "entries": 1,
+          "source_bytes": 941
+        }
+      ],
+      "paths_sha256": "9ec8ab5dee16faf97a3690a42177a42433e9de7db699faa4fc01a56ee4d7ecf0"
+    },
+    {
+      "unit": "stage1_grounding_pilot_20261107",
+      "files": 62,
+      "directories": 18,
+      "symlinks": 0,
+      "source_bytes": 20161343,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_grounding_pilot_20261107--0001.tar.gz",
+          "bytes": 19640094,
+          "sha256": "ae885a5b3c459cf34c8452a4c4334182e2d71692912c39ab9d432b0cbb7ff380",
+          "manifest": "metadata/output_files/stage1_grounding_pilot_20261107--0001.jsonl.gz",
+          "manifest_sha256": "856638d9214b0f42112408c2d477757649cfe4692570ad1aac7ea1b0c84ca4b4",
+          "entries": 80,
+          "source_bytes": 20161343
+        }
+      ],
+      "paths_sha256": "cab0bd371832a2d6c3c27ececcb299044ed1ada01251b20a7274dfe895c756aa"
+    },
+    {
+      "unit": "stage1_navtrain_8gpu_full",
+      "files": 237473,
+      "directories": 115,
+      "symlinks": 0,
+      "source_bytes": 6280581906,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0001.tar.gz",
+          "bytes": 62178531,
+          "sha256": "5453ab27ea7bd7cd67cc9c5fe945328aaf23c881dac5b6468fc648709d7b5324",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0001.jsonl.gz",
+          "manifest_sha256": "c53dcdfdfff6a7fe3c5133cb5a79927469549e935034353413a2ba5f6713c0d0",
+          "entries": 11649,
+          "source_bytes": 536868451
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0002.tar.gz",
+          "bytes": 40095747,
+          "sha256": "370a09af35309cfa5887864bed4596fd86fb7e94efaa44cf4b61807465800006",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0002.jsonl.gz",
+          "manifest_sha256": "e370852213ccea3b9d4182c164fbd79c354d7970cf06aa724c7b7ae33b70cc8d",
+          "entries": 20000,
+          "source_bytes": 175675339
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0003.tar.gz",
+          "bytes": 129930203,
+          "sha256": "d937aef4ebf5d9c938976db3c7a62023120b1cc61c95d56ea87626a6835109e0",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0003.jsonl.gz",
+          "manifest_sha256": "b91838eeac32e76624f3426f8e7ceb7e986100f682ac8f9bb4c0b38902a6487e",
+          "entries": 8258,
+          "source_bytes": 536843536
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0004.tar.gz",
+          "bytes": 45060970,
+          "sha256": "45557bd8e09264817e1502448d43168cf9ad7cac3c0d6a6a35be7baa0db802d8",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0004.jsonl.gz",
+          "manifest_sha256": "e3692164e74a0aaa19414c5e440b911087129b1936c03f3e8c562ca93c1aa372",
+          "entries": 20000,
+          "source_bytes": 292098461
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0005.tar.gz",
+          "bytes": 126655506,
+          "sha256": "db8278f42fb2f77d1836b793347e7a68297ecbd4ba6f253b20fa19772839de6e",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0005.jsonl.gz",
+          "manifest_sha256": "686bacc7649cb6b8ab9d3e25869d1b33aecf307514db751faee497eb234013c1",
+          "entries": 12510,
+          "source_bytes": 536862004
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0006.tar.gz",
+          "bytes": 42053026,
+          "sha256": "86f6d0df2ca540c77eb961d5137bb65d25d4923aae77a0f391f5ac781f8df747",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0006.jsonl.gz",
+          "manifest_sha256": "d958c5f7c3353fd5fe19aef31a077533a6ccde0f4269db25b5e883817586b2e5",
+          "entries": 20000,
+          "source_bytes": 255946022
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0007.tar.gz",
+          "bytes": 113188067,
+          "sha256": "cba78f0d1f74da913cb0e2b757608bfa0278db64065ebbe7d016028dc5b84e05",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0007.jsonl.gz",
+          "manifest_sha256": "48f2e1493d29b84ad682d26498b39505878be28b95c8e9a875c0477ca17c3181",
+          "entries": 10945,
+          "source_bytes": 536824616
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0008.tar.gz",
+          "bytes": 40182488,
+          "sha256": "192b9fd155e58c82a9e8de85c6b027dd231cd87038cffc2d47d9619a8968b9fc",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0008.jsonl.gz",
+          "manifest_sha256": "f4007f8d201bfef691e45533d8162990b1c8d6cb536182cd232a87788021f388",
+          "entries": 20000,
+          "source_bytes": 204678357
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0009.tar.gz",
+          "bytes": 109401809,
+          "sha256": "b921a0dc1088cc2ecc0d6b21cc1d7c3da55699816cff32259d47418d24bd0229",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0009.jsonl.gz",
+          "manifest_sha256": "83505cec17ef8ccb20e60132a4127cb70abd72dad0143fe4594464204f2b8996",
+          "entries": 9743,
+          "source_bytes": 536868241
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0010.tar.gz",
+          "bytes": 118636806,
+          "sha256": "854a3c7289f276ab36aeae4c2641fe4ecfa6dbeeadced0c4be07280d6551f2b8",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0010.jsonl.gz",
+          "manifest_sha256": "ea8899394e7cd424b5466a3ae92279c62411747ae6f760d9d98f5d4c3905bc43",
+          "entries": 20000,
+          "source_bytes": 491466982
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0011.tar.gz",
+          "bytes": 46979460,
+          "sha256": "ee582174d13e09e4b6b0e289c2afca16917fa51134f0ee770f3edcb573add616",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0011.jsonl.gz",
+          "manifest_sha256": "8980cb618be703fc72963b2a1889b5efe38e0ec9569362baa22092eb6e47f6a3",
+          "entries": 20000,
+          "source_bytes": 356676594
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0012.tar.gz",
+          "bytes": 147970244,
+          "sha256": "f7932a50b4dcc339d6b299aacacd9a7e3cfd1258d09df880b71346aed9863b92",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0012.jsonl.gz",
+          "manifest_sha256": "108e7bc353907bd3885979d326c721730371f6d1f67224e63fe3128a1a1c2392",
+          "entries": 15300,
+          "source_bytes": 536823970
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0013.tar.gz",
+          "bytes": 45732548,
+          "sha256": "b5499ff73e669900efc16bf5da0f0d2a53f56617680a37b5290d9bf434b24e7a",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0013.jsonl.gz",
+          "manifest_sha256": "96cafe8d1d6a2934b6af13730fd55d02df336ea3123b81dd9d61dfc7a5e17689",
+          "entries": 20000,
+          "source_bytes": 314503949
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0014.tar.gz",
+          "bytes": 101949193,
+          "sha256": "429b4c972e3d2518227b7502b87f24dfb3f2ec4481afba86df976098fa264a49",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0014.jsonl.gz",
+          "manifest_sha256": "56f16226167bf33879272c3d4df336e9fa560f3d0880ecf9222e77f76752845e",
+          "entries": 11582,
+          "source_bytes": 536855515
+        },
+        {
+          "path": "data/generated_outputs/stage1_navtrain_8gpu_full--0015.tar.gz",
+          "bytes": 109999531,
+          "sha256": "aa2024dbb6f38ecc80aa324b7d2f8adf3617132a668571725a02030e32d45169",
+          "manifest": "metadata/output_files/stage1_navtrain_8gpu_full--0015.jsonl.gz",
+          "manifest_sha256": "15ec794765211d520f2b8e3e8a31783292be9fd8afdcb4e851ddc6cddfd02984",
+          "entries": 17601,
+          "source_bytes": 431589869
+        }
+      ],
+      "paths_sha256": "66c662816cf7aed1bf9c0bb6b1e058ad293a956f4d737e9d5d6eb5026c74e4a1"
+    },
+    {
+      "unit": "stage2_code_review_20261107",
+      "files": 3,
+      "directories": 1,
+      "symlinks": 0,
+      "source_bytes": 4424,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_code_review_20261107--0001.tar.gz",
+          "bytes": 1363,
+          "sha256": "5bfde0c44097a24acb4b5bb1149423d45dc4395bea3838d83b2f8436e3d0ef87",
+          "manifest": "metadata/output_files/stage2_code_review_20261107--0001.jsonl.gz",
+          "manifest_sha256": "853d790de883b57863a51ccc2e6ca05623782fb0728693152182857970e4f311",
+          "entries": 4,
+          "source_bytes": 4424
+        }
+      ],
+      "paths_sha256": "3f478c0a48550b3ca76f855d589c16895058c43f1252a59907e0a633be0de7cd"
+    },
+    {
+      "unit": "stage2_focus_v1_8gpu_pilot160",
+      "files": 1792,
+      "directories": 208,
+      "symlinks": 0,
+      "source_bytes": 29525561,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v1_8gpu_pilot160--0001.tar.gz",
+          "bytes": 5806409,
+          "sha256": "265d31391ca1c85dad4eba18bf3e4b852d30933efe283be6d4de36c3ff122a03",
+          "manifest": "metadata/output_files/stage2_focus_v1_8gpu_pilot160--0001.jsonl.gz",
+          "manifest_sha256": "2d739c4c0ce23c04b62b689fc9c531e987c817ee5a97ad278b35ae104c35c0e9",
+          "entries": 2000,
+          "source_bytes": 29525561
+        }
+      ],
+      "paths_sha256": "0521871598be169f5e80e6dc71810b4c91dc234731cd3a5c6d7c1079411675cf"
+    },
+    {
+      "unit": "stage2_focus_v1_pilot",
+      "files": 94,
+      "directories": 40,
+      "symlinks": 0,
+      "source_bytes": 701080,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v1_pilot--0001.tar.gz",
+          "bytes": 169157,
+          "sha256": "0d969af43f3978d0bd6fff210bb88cd538d858c3a84348db226f37d887f64102",
+          "manifest": "metadata/output_files/stage2_focus_v1_pilot--0001.jsonl.gz",
+          "manifest_sha256": "ebe7f83b373e25e939cce126c54f230881f5b7df2fcf7a437da0c24b48e09c70",
+          "entries": 134,
+          "source_bytes": 701080
+        }
+      ],
+      "paths_sha256": "3e1d6be1b65ef80fe6fcdc259b50c55b5106e391d73fc278a3222440236732b0"
+    },
+    {
+      "unit": "stage2_focus_v22_8gpu_pilot160",
+      "files": 1738,
+      "directories": 205,
+      "symlinks": 0,
+      "source_bytes": 28593358,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v22_8gpu_pilot160--0001.tar.gz",
+          "bytes": 5656730,
+          "sha256": "ef7f632aba4bc62768e3aca6abb16e99673f8c675141babd527ce55da44ebc0f",
+          "manifest": "metadata/output_files/stage2_focus_v22_8gpu_pilot160--0001.jsonl.gz",
+          "manifest_sha256": "ea20a8d37b70777da9a83eb485c05bcc51bd2ff296026ac218cca33a0ca8cc03",
+          "entries": 1943,
+          "source_bytes": 28593358
+        }
+      ],
+      "paths_sha256": "bcd50f8e29d2eafd4657c29fe658391ddd9ea700d7c2ef0fb8c97279994a6e32"
+    },
+    {
+      "unit": "stage2_focus_v2_full",
+      "files": 24,
+      "directories": 30,
+      "symlinks": 0,
+      "source_bytes": 1533872,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full--0001.tar.gz",
+          "bytes": 325353,
+          "sha256": "ad0d0b237671ddbc4829dbfb7ddffa2ec7581fb79e24b32b0f256ef31bf376fe",
+          "manifest": "metadata/output_files/stage2_focus_v2_full--0001.jsonl.gz",
+          "manifest_sha256": "297333bbd1304908cb0613302cad1b6cc7a7d106e3da973ec2b3816112ca8cb5",
+          "entries": 54,
+          "source_bytes": 1533872
+        }
+      ],
+      "paths_sha256": "cb6ab9f32192a595091194132f99e356d6488a795069adf8aa997e190b56b6a8"
+    },
+    {
+      "unit": "stage2_focus_v2_full_p3",
+      "files": 347326,
+      "directories": 592,
+      "symlinks": 0,
+      "source_bytes": 7194442120,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0001.tar.gz",
+          "bytes": 69730212,
+          "sha256": "f3f698cfc168030bf94078dee0a7f520d44664503730b0cb981434441b99ac11",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0001.jsonl.gz",
+          "manifest_sha256": "2a3ea7fe232f72115c2695c10e657ebfcade1820f8178c14a8298060962eaad4",
+          "entries": 20000,
+          "source_bytes": 378677972
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0002.tar.gz",
+          "bytes": 85052094,
+          "sha256": "11d50297dd1212c63b059878a42409c7bc28119f23b92f8a5ffcb5260ac6eeb1",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0002.jsonl.gz",
+          "manifest_sha256": "7f913d26834ccb066ff50737adf0cdd35582915c3f53cce6c994c2e4a36f191f",
+          "entries": 17025,
+          "source_bytes": 535643519
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0003.tar.gz",
+          "bytes": 102250872,
+          "sha256": "23a7f6dfe873ad7505d4563ed7b7edac4fef123ea836f017e719818a9e290929",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0003.jsonl.gz",
+          "manifest_sha256": "d773845a744c5d6967c5bf9da9ad352e48e305d60a8e3d9f26732570df2e8959",
+          "entries": 19008,
+          "source_bytes": 536861916
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0004.tar.gz",
+          "bytes": 85184578,
+          "sha256": "d7a85e251dd8c9a6a30888f441b49729d3148ee6874824bfdf4e529ce8b01632",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0004.jsonl.gz",
+          "manifest_sha256": "1af392887f90a9ec3be7e5e42f9c2f0e0e275d7f44ea1d48396edda6633890df",
+          "entries": 20000,
+          "source_bytes": 389579348
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0005.tar.gz",
+          "bytes": 80670551,
+          "sha256": "f74ba5e56674c956476c9ee6cef39e6b55032fc2aaad8f3f185ae505e5095a6c",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0005.jsonl.gz",
+          "manifest_sha256": "c0f2c267b51963022b2ed981b8c092f2508bf3dee9c03a4d4a6f6fd8a94301fb",
+          "entries": 20000,
+          "source_bytes": 379692507
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0006.tar.gz",
+          "bytes": 105851977,
+          "sha256": "7dea15129eb30cf31b6f20ac0b523053fce6f3997d3cc38d8108138a6463654d",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0006.jsonl.gz",
+          "manifest_sha256": "d52087235d2d9bdb7dc4144d2f02828c162bd0d20fc435c4f9abb2ea275c5319",
+          "entries": 20000,
+          "source_bytes": 470028477
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0007.tar.gz",
+          "bytes": 90737059,
+          "sha256": "7af030983768357ad5a4321d4096de90c3fa983c3bd8d84f631cb8ba0a89b16f",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0007.jsonl.gz",
+          "manifest_sha256": "df492f15aee883f037a26008a8cbec017543d94ab4bff80204e9ef8f4734581a",
+          "entries": 20000,
+          "source_bytes": 394215557
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0008.tar.gz",
+          "bytes": 73024172,
+          "sha256": "14b439f087bfe2cfc66276a1f862ae5c5bfca85fb410a556548587f19aa56fea",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0008.jsonl.gz",
+          "manifest_sha256": "387cad4c06c72c5389b5c95882cbba61c0908ca31a01cb78629041e8fc566b96",
+          "entries": 20000,
+          "source_bytes": 340525719
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0009.tar.gz",
+          "bytes": 91547070,
+          "sha256": "317957ff3b9afc51b9492ae039f52dcd2a45bbe01b0f508c65cf00d2178ebdf5",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0009.jsonl.gz",
+          "manifest_sha256": "3157d86d8586a8891e31500fa76da7c4425abc83788ef53be6fb1b9bc3792a4c",
+          "entries": 20000,
+          "source_bytes": 416379005
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0010.tar.gz",
+          "bytes": 100980689,
+          "sha256": "58c920f8b9a9d835eff0fce07482e849304c1182fd57258f512277e7f09f1eea",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0010.jsonl.gz",
+          "manifest_sha256": "e34ffc4f2014d9e6fc96fe8ba46d1dddf528237392a41c29c22d6fcc907cf143",
+          "entries": 20000,
+          "source_bytes": 451445050
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0011.tar.gz",
+          "bytes": 85664572,
+          "sha256": "e71dd660d245601db0bb4141af6ffd7317f00eda743091f113f7e0f01572c834",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0011.jsonl.gz",
+          "manifest_sha256": "b6a068ed51d5ba027653fbabafecf77aee84cbddbb105cc6d50c4a831763cbf9",
+          "entries": 20000,
+          "source_bytes": 397615397
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0012.tar.gz",
+          "bytes": 96121427,
+          "sha256": "a5903199eae43abe0f15da49b477b6d62a3471a2fb2c92052d9b7a0485b3507d",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0012.jsonl.gz",
+          "manifest_sha256": "6e5847dff1a64566d62a0c3623926d0deb29cb27b868316058ca0952fc554122",
+          "entries": 20000,
+          "source_bytes": 453265772
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0013.tar.gz",
+          "bytes": 95029762,
+          "sha256": "76728ed4c053752062770b8871e8b42a69a3d3ef355806296cfff5df6f028394",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0013.jsonl.gz",
+          "manifest_sha256": "50cb64e24cd9263309f254bec719a712203e8066dc06858e8f01778500c902ea",
+          "entries": 20000,
+          "source_bytes": 410387309
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0014.tar.gz",
+          "bytes": 61930798,
+          "sha256": "c673c7653e2794b7126323e810e1d7ebd4015d83cea2320e788d488161033fcf",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0014.jsonl.gz",
+          "manifest_sha256": "2314bb0114e32da1b493d62e880fbd62af81f4b0a8bffcaaea7fd37485490e9b",
+          "entries": 20000,
+          "source_bytes": 303019950
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0015.tar.gz",
+          "bytes": 115786117,
+          "sha256": "e6b7f16d7b2fe3559a3e990a2059c3a30e8cb273385a2f2a2b71fe4f5791b684",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0015.jsonl.gz",
+          "manifest_sha256": "4a494231807600076b4fe94520eda05e9cfad2e46d4ef6a72f11e5f86a1e5bc6",
+          "entries": 19189,
+          "source_bytes": 527452037
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0016.tar.gz",
+          "bytes": 62948801,
+          "sha256": "3d94b59a408d19a4aaeb4db2aff0854f789078c01b18ea4d7199e3a1ab419b77",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0016.jsonl.gz",
+          "manifest_sha256": "b5037b010f585a2af7863beee8fdfffea549e0f38926911f153bb8f6e9a25a02",
+          "entries": 20000,
+          "source_bytes": 327012083
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0017.tar.gz",
+          "bytes": 54580058,
+          "sha256": "21b3633402b92d5529555a7d2e60a8a71fa0ca3eac31dcf14d73c97562f695b7",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0017.jsonl.gz",
+          "manifest_sha256": "b632119e254c9be7a09a65dca87cb5ebf9a99cbc35f39f84b5a980d2c502dc0b",
+          "entries": 20000,
+          "source_bytes": 294087925
+        },
+        {
+          "path": "data/generated_outputs/stage2_focus_v2_full_p3--0018.tar.gz",
+          "bytes": 34576897,
+          "sha256": "c6b60c31bc4dfabe8118e81e8efc186918f0a36fd07c06eb01965038a9a9605d",
+          "manifest": "metadata/output_files/stage2_focus_v2_full_p3--0018.jsonl.gz",
+          "manifest_sha256": "6d73441b50966dd5ec13e5d121fcd2a9eb28c2a5a416f85a9d36dfc0c8a25ed2",
+          "entries": 12696,
+          "source_bytes": 188552577
+        }
+      ],
+      "paths_sha256": "70b2cf521cfca64f868f40c82eb73a36f6284aa2c3cdc14ceaff983641a2a6fe"
+    },
+    {
+      "unit": "stage2_focus_v2b_8gpu_pilot160",
+      "files": 1792,
+      "directories": 208,
+      "symlinks": 0,
+      "source_bytes": 27771405,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_focus_v2b_8gpu_pilot160--0001.tar.gz",
+          "bytes": 5689812,
+          "sha256": "c30f279dbf8f3fc9fad53d40af7017558057474f110fd0f4b07edbc8ab0c163c",
+          "manifest": "metadata/output_files/stage2_focus_v2b_8gpu_pilot160--0001.jsonl.gz",
+          "manifest_sha256": "fead6a08c25ed77b56f8a82e5e56e0d184f3765918b19b4df4c6608f1bcc5fbd",
+          "entries": 2000,
+          "source_bytes": 27771405
+        }
+      ],
+      "paths_sha256": "5b472d6cbfc3fa14d2fdcc5c6fc958b908cdb4a4c66b1426547366187e989922"
+    },
+    {
+      "unit": "stage2_navigation_no_rewrite_v2_8gpu_full",
+      "files": 43018,
+      "directories": 56,
+      "symlinks": 0,
+      "source_bytes": 3390922051,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0001.tar.gz",
+          "bytes": 130065573,
+          "sha256": "bbf5c5f637da0d9947282da29e398b74a4e19a2ea4d5980570ddf86985e074f4",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0001.jsonl.gz",
+          "manifest_sha256": "f44e3401f6ffed222a281a701895310c655252c6c9328371b013e6fd84d864c6",
+          "entries": 5517,
+          "source_bytes": 536862738
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0002.tar.gz",
+          "bytes": 117062660,
+          "sha256": "bbdde31137963cea817cae3899126801395863a1e6aa5d690dce14ece6a970d9",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0002.jsonl.gz",
+          "manifest_sha256": "410953af1914b073ddbf42b89d922e7d5665125c23aeed5e480747a46613f92f",
+          "entries": 9022,
+          "source_bytes": 536860178
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0003.tar.gz",
+          "bytes": 99425938,
+          "sha256": "f0b07fffde1fd89eaf405710260bb91bd56692340c3c6ca06619ce2fc2973980",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0003.jsonl.gz",
+          "manifest_sha256": "a3f899f60e10d6053adbcee7acba7b69cc4b1adee691f869a5bb036893828e69",
+          "entries": 6758,
+          "source_bytes": 439055787
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0004.tar.gz",
+          "bytes": 93507178,
+          "sha256": "2592030845b9d04a703d5fae5adf9b184a74a9629be0676b1f4627fe28f46b8a",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0004.jsonl.gz",
+          "manifest_sha256": "8781ccc0214ba2bf0a5ca6b41de9a0da182f30a26edbf998abad40934cafd9b2",
+          "entries": 5348,
+          "source_bytes": 397097127
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0005.tar.gz",
+          "bytes": 85925629,
+          "sha256": "f9b343c1cf66796f55f4a3de4272d9a1b5c67f042aa643a8329129604241b5ab",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0005.jsonl.gz",
+          "manifest_sha256": "78d51887814a6984191930a9a96003ec4edda183c6f080e05231ed2694ca1b9f",
+          "entries": 5454,
+          "source_bytes": 375000619
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0006.tar.gz",
+          "bytes": 128010758,
+          "sha256": "7ff8ba5dc6259511bc16f5411525bf3fddd68a10276c7cd0811541f7d2bd6cb6",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0006.jsonl.gz",
+          "manifest_sha256": "eb879018855e8005084309056370650e8cb3b890d25a5951bcbeb72850e62a6d",
+          "entries": 5427,
+          "source_bytes": 504855696
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0007.tar.gz",
+          "bytes": 81941852,
+          "sha256": "31be6c141394674639f3d3bd03fae50bb31593c391629e3dc76ea5ae17bdcf3f",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0007.jsonl.gz",
+          "manifest_sha256": "ef56cdc0570727f836d8cfdc118f87f4f35f7d88d7abd5d87da9b45a19c99c9b",
+          "entries": 5545,
+          "source_bytes": 362305692
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full--0008.tar.gz",
+          "bytes": 74201242,
+          "sha256": "fcf4b83fa49e467d8272d277cfd219163a8f9a0c625a661817c1dd79eaab0ecc",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full--0008.jsonl.gz",
+          "manifest_sha256": "fe7304bdfb703534707b533edc2b9370c3fa96477d7ef522d0441181cb708056",
+          "entries": 3,
+          "source_bytes": 238884214
+        }
+      ],
+      "paths_sha256": "18e2833b20d142113581243b72e0b04667cddb925a90f27332bf27c21adc8210"
+    },
+    {
+      "unit": "stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109",
+      "files": 14952,
+      "directories": 46,
+      "symlinks": 0,
+      "source_bytes": 2644686547,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0001.tar.gz",
+          "bytes": 120031937,
+          "sha256": "7b6d2a5026fbee7af76d437c1a34a1952ab09f69a739be456130bfecf1d4d67b",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0001.jsonl.gz",
+          "manifest_sha256": "3fb8637e2e9da5dbd0645154c728b7639780116dcebc881bea09800488042a0e",
+          "entries": 3711,
+          "source_bytes": 460262967
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0002.tar.gz",
+          "bytes": 100151963,
+          "sha256": "039567e59a6ca4f9f7fb5bcc2f2c1e6e30e298fc2ebd6ef15bb5305f22c3d638",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0002.jsonl.gz",
+          "manifest_sha256": "868177162ce71d763d25f82f20eaa5f368965f9c1c2cdebe4937ccd8b2767d84",
+          "entries": 1879,
+          "source_bytes": 354548417
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0003.tar.gz",
+          "bytes": 87921117,
+          "sha256": "252934d2ee2a8aa59258ebbb713358a91520750b125539069de02cb5172264f9",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0003.jsonl.gz",
+          "manifest_sha256": "9a71d640387cc572c24eec9db2e0955066402b0cd2d0eefb077757c2222a7511",
+          "entries": 1942,
+          "source_bytes": 315586676
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0004.tar.gz",
+          "bytes": 155659626,
+          "sha256": "97131f155504ab7d582170760735e7208289e6baeee930350b1577cca50f926e",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0004.jsonl.gz",
+          "manifest_sha256": "e4ad58bbb0af756a7cb501903140ccefa04acc991d50909a050c23f4009e972a",
+          "entries": 1910,
+          "source_bytes": 530363869
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0005.tar.gz",
+          "bytes": 126706378,
+          "sha256": "038858673f8ba72351be95dc22dbf47e8cc2cb7a9cb82a1b1b9f9e6967f653b9",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0005.jsonl.gz",
+          "manifest_sha256": "f2af481497ec45089371db8d2582e176f2b65040d49642f0d020553a90bcd880",
+          "entries": 3741,
+          "source_bytes": 476463783
+        },
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0006.tar.gz",
+          "bytes": 147430507,
+          "sha256": "a3c3793c6f587cb1ae13e81afdc334a3f0305c50835167010964d34cbb2ca865",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_8gpu_full_rerun_20261109--0006.jsonl.gz",
+          "manifest_sha256": "a794cbbb8b7131d1f05e01a1014aeac6ced8bddd8a68fd1a34035e616f6f4dad",
+          "entries": 1815,
+          "source_bytes": 507460835
+        }
+      ],
+      "paths_sha256": "4c861b3e371e63d86f2d56641d5f3a957cd1592022e4bbfe48a846703d5be8ca"
+    },
+    {
+      "unit": "stage2_navigation_no_rewrite_v2_final_20261107",
+      "files": 75,
+      "directories": 52,
+      "symlinks": 0,
+      "source_bytes": 270828,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_final_20261107--0001.tar.gz",
+          "bytes": 84132,
+          "sha256": "5dd7c0b259298fb0005d2b7ec5822505966ff62cb20f2d38a01b6874433c2f30",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_final_20261107--0001.jsonl.gz",
+          "manifest_sha256": "3eb683a402ae774a6d5c3db1c987e86c75b0180278b154a21cffafecaf03cecd",
+          "entries": 127,
+          "source_bytes": 270828
+        }
+      ],
+      "paths_sha256": "413e7cb82536678326aebd80a9bd61b77e4f530e8f6fc20ba51a5f22f43a12b1"
+    },
+    {
+      "unit": "stage2_navigation_no_rewrite_v2_verified_20261107",
+      "files": 67,
+      "directories": 43,
+      "symlinks": 0,
+      "source_bytes": 250818,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_navigation_no_rewrite_v2_verified_20261107--0001.tar.gz",
+          "bytes": 80628,
+          "sha256": "fc50d0c1540b5f49bddeebc1168c129516900f297e6bf81ae38d2ad0cdaf01fd",
+          "manifest": "metadata/output_files/stage2_navigation_no_rewrite_v2_verified_20261107--0001.jsonl.gz",
+          "manifest_sha256": "cdb4ce1581f0dab3aff4c82ede8468478a554ccf16d0b354d315898fe5930387",
+          "entries": 110,
+          "source_bytes": 250818
+        }
+      ],
+      "paths_sha256": "17571f36c8dc159e0f9da6662a1bd77b057937f9893224e9e1ed86b94a60b4ff"
+    },
+    {
+      "unit": "stage2_navigation_verified_20261107",
+      "files": 107,
+      "directories": 52,
+      "symlinks": 0,
+      "source_bytes": 23393357,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_navigation_verified_20261107--0001.tar.gz",
+          "bytes": 23158978,
+          "sha256": "4d9c44cffff52c14d8537419c5d4fe8329e54cd34288e6d4d7ca51780a5e53b0",
+          "manifest": "metadata/output_files/stage2_navigation_verified_20261107--0001.jsonl.gz",
+          "manifest_sha256": "cf978774115b6b366fc21324cd0cc4db1091b70df3d99030f7a63db021bcec0a",
+          "entries": 159,
+          "source_bytes": 23393357
+        }
+      ],
+      "paths_sha256": "11d5bbcf01d708497cddc9a77515ccaf51f862f90fd95818c2284b2820d5a6ac"
+    },
+    {
+      "unit": "stage2_no_rewrite_fault_checks_20261107",
+      "files": 39,
+      "directories": 21,
+      "symlinks": 2,
+      "source_bytes": 116171,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage2_no_rewrite_fault_checks_20261107--0001.tar.gz",
+          "bytes": 32040,
+          "sha256": "5cb1ea241565f8100b1fc9a086bb92ccb5122bf147bc5cb97cf04efd0f92fb5a",
+          "manifest": "metadata/output_files/stage2_no_rewrite_fault_checks_20261107--0001.jsonl.gz",
+          "manifest_sha256": "0f1f2d040530e9397c36923622d876972bce98f4cb8bd2281ee259bef07ce801",
+          "entries": 62,
+          "source_bytes": 116171
+        }
+      ],
+      "paths_sha256": "99f263e4cb409deae0a1a04bb9a6f867ab3622c7f5a2dd1dba5b108d6f210a90"
+    },
+    {
+      "unit": "stage3_instance_full__pilot_report.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 21970,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__pilot_report.json--0001.tar.gz",
+          "bytes": 6634,
+          "sha256": "6f1dad8a42dae76f8f1aa766accf6b7e8ebb83a43f710cfe330226802b573226",
+          "manifest": "metadata/output_files/stage3_instance_full__pilot_report.json--0001.jsonl.gz",
+          "manifest_sha256": "4ee094b352a2e3696ec057d60bf0a3e9fca03906cb09619b0a1344ca29ebf0e3",
+          "entries": 1,
+          "source_bytes": 21970
+        }
+      ],
+      "paths_sha256": "7ac2f85406dae03e2fbabe94225cd50b339198f75993fbe1e61d44baef5861b1"
+    },
+    {
+      "unit": "stage3_instance_full__test__COMPLETE.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 116,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__COMPLETE.json--0001.tar.gz",
+          "bytes": 431,
+          "sha256": "3290862497372a30e3adba146331d03e2bae956c6d1c5e74054bd5d7f5aaf79a",
+          "manifest": "metadata/output_files/stage3_instance_full__test__COMPLETE.json--0001.jsonl.gz",
+          "manifest_sha256": "8c9425b1b20036920814a539b06e9263a875ab1cba08432afddb4db363cd4165",
+          "entries": 1,
+          "source_bytes": 116
+        }
+      ],
+      "paths_sha256": "45f18a273e43f2fd0c35e7f22f17afc7443aaa4dc3d84b14214e1be857c9aea5"
+    },
+    {
+      "unit": "stage3_instance_full__test__dataset_index.jsonl",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 33637044,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__dataset_index.jsonl--0001.tar.gz",
+          "bytes": 2754628,
+          "sha256": "4d49f27e2b4d0f65d0af7008dcb9cd69296f5f33c79867fc5ee9edcf39888761",
+          "manifest": "metadata/output_files/stage3_instance_full__test__dataset_index.jsonl--0001.jsonl.gz",
+          "manifest_sha256": "e78019f5afa43b564705ae0420e7b55e198bb778b810b8ce60e3a3b661c120fd",
+          "entries": 1,
+          "source_bytes": 33637044
+        }
+      ],
+      "paths_sha256": "def8e83a2afd2e58d90e7b6a5df06fd47385a54f928f3d3835c226d99b367266"
+    },
+    {
+      "unit": "stage3_instance_full__test__launcher_logs",
+      "files": 48,
+      "directories": 27,
+      "symlinks": 0,
+      "source_bytes": 12879875,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__launcher_logs--0001.tar.gz",
+          "bytes": 1687709,
+          "sha256": "20ecb36257436782acd8983802b48a2dc7036415113471e59eff1d5db20d6743",
+          "manifest": "metadata/output_files/stage3_instance_full__test__launcher_logs--0001.jsonl.gz",
+          "manifest_sha256": "c30a9e02f8605b975bcbfe253a0e4429d1136ca906049880f0588eb97331a82f",
+          "entries": 75,
+          "source_bytes": 12879875
+        }
+      ],
+      "paths_sha256": "de3fadcee8dfb30a2e24fce8abf4e27ba2384fc3060f8b726f348f31fddad381"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0000",
+      "files": 5218,
+      "directories": 448,
+      "symlinks": 0,
+      "source_bytes": 123502408,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0000--0001.tar.gz",
+          "bytes": 97077730,
+          "sha256": "525741bf14276ed3fb2cdf94661d64d9bcc741db83766c5628c3f574864003b0",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0000--0001.jsonl.gz",
+          "manifest_sha256": "eaebc5dfe6697ca05c2311ca9208aa157f3250a0a1358dc3c37be0a88b4eca0f",
+          "entries": 5666,
+          "source_bytes": 123502408
+        }
+      ],
+      "paths_sha256": "6b78c035296f6cd267ca093f412e85627773b31c67ee0f29c6ba9b8ee01f4a7f"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0001",
+      "files": 4799,
+      "directories": 419,
+      "symlinks": 0,
+      "source_bytes": 115548789,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0001--0001.tar.gz",
+          "bytes": 92681405,
+          "sha256": "59e0f547a6e89c0ad08ab85b55556d6fee7a11cc4a231853ada1f5c7d0822892",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0001--0001.jsonl.gz",
+          "manifest_sha256": "ec8474aaac2eadfaf7a74c2eaa31d487047fab81b023940fdbf494ac362b8983",
+          "entries": 5218,
+          "source_bytes": 115548789
+        }
+      ],
+      "paths_sha256": "56dd78dd9771e79aebbbbc3327bb71a7df39eece5b3d1029c4651725611e73fa"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0002",
+      "files": 5070,
+      "directories": 435,
+      "symlinks": 0,
+      "source_bytes": 144822453,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0002--0001.tar.gz",
+          "bytes": 119396959,
+          "sha256": "d7709434d0cd05d7fd2ed2304d2b829dcd9ec41abd6978615039309eb5c8099b",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0002--0001.jsonl.gz",
+          "manifest_sha256": "818ce864b252501fc0698aa8cabe75b165229785e2168aaa202dba4dd7435408",
+          "entries": 5505,
+          "source_bytes": 144822453
+        }
+      ],
+      "paths_sha256": "35600eb7e49d7e8480567911e49283ce60b277bbbcb3f659bddaa5b17eff2cd2"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0003",
+      "files": 4310,
+      "directories": 377,
+      "symlinks": 0,
+      "source_bytes": 100622489,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0003--0001.tar.gz",
+          "bytes": 81776268,
+          "sha256": "3f3fe9459722eaaccded3c5129828316e9a3c68ea41fe17bed1d0735733dfe6c",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0003--0001.jsonl.gz",
+          "manifest_sha256": "393ca25eb687f8dcc2c1945346e7e5661d6cb80142936df506c7b5a22dd6f29e",
+          "entries": 4687,
+          "source_bytes": 100622489
+        }
+      ],
+      "paths_sha256": "a9d82cd69b1f0cba4edaa1e552856e855dd457a39e2fdaf8689325ac3afc0371"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0004",
+      "files": 3799,
+      "directories": 308,
+      "symlinks": 0,
+      "source_bytes": 119552219,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0004--0001.tar.gz",
+          "bytes": 102130053,
+          "sha256": "953738f5b1c53f093d21041e91d1371a2e59564dee36d5ca3d066fd2676440ae",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0004--0001.jsonl.gz",
+          "manifest_sha256": "94844239cc32c62f06f5154a3a1e7c91b62e3b46f828cc0f25eee61a698c5fce",
+          "entries": 4107,
+          "source_bytes": 119552219
+        }
+      ],
+      "paths_sha256": "e35b641175c9e2d43b4339fce8fbe83761563a513251cea52194ae88a93051b0"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0005",
+      "files": 7821,
+      "directories": 671,
+      "symlinks": 0,
+      "source_bytes": 206209322,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0005--0001.tar.gz",
+          "bytes": 171321357,
+          "sha256": "f50cc65e86a2ace53e675ea80b7ce4374052c1f3c5d600f8d90d2759731af259",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0005--0001.jsonl.gz",
+          "manifest_sha256": "1539bbe87454d71a63f7ab2be295bd7ef6f8f721894319b17753878c1925da9c",
+          "entries": 8492,
+          "source_bytes": 206209322
+        }
+      ],
+      "paths_sha256": "c82d9e2a5e7bc040f8256841037a32398e3a7e81e906ab815885053470bf0865"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0006",
+      "files": 5527,
+      "directories": 474,
+      "symlinks": 0,
+      "source_bytes": 138342652,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0006--0001.tar.gz",
+          "bytes": 113152738,
+          "sha256": "0819813b12052dac96c24336966587833bd12e45f1b41c6563904488d70ee139",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0006--0001.jsonl.gz",
+          "manifest_sha256": "d35ae4ad774c0e7405870a4c6d445b3203b54a0ed24629cf705d179ace0334b3",
+          "entries": 6001,
+          "source_bytes": 138342652
+        }
+      ],
+      "paths_sha256": "63d04f5396ec7772ff0aec9be94e6d60b814be92963dd667f5b8b6cbfc30a6a8"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0007",
+      "files": 6947,
+      "directories": 637,
+      "symlinks": 0,
+      "source_bytes": 185014435,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0007--0001.tar.gz",
+          "bytes": 151820798,
+          "sha256": "d69fefe0321cbe98378bd30b9bdb025d0a8c3383fbaa0a61f531e24e77e50967",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0007--0001.jsonl.gz",
+          "manifest_sha256": "da0cb8c630917efa9d79ff8f357472179df599cb2a0d50ee53c8a3c17e1f376e",
+          "entries": 7584,
+          "source_bytes": 185014435
+        }
+      ],
+      "paths_sha256": "ef661ff3a414a71f5d13343e9c682617e6f62647813fdcac07f6a274f84cb8d1"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0008",
+      "files": 5574,
+      "directories": 442,
+      "symlinks": 0,
+      "source_bytes": 173761255,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0008--0001.tar.gz",
+          "bytes": 146804999,
+          "sha256": "92e708d64f82289dfaceb23bf3226b032320a5a40cbd1bbf79e74ed65ac4de01",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0008--0001.jsonl.gz",
+          "manifest_sha256": "e391f8e640998b50b43a0124381472d35c1440768c99371ddb39feeab7289b3b",
+          "entries": 6016,
+          "source_bytes": 173761255
+        }
+      ],
+      "paths_sha256": "ab62c70b347eefdcc21a7c849e26c62c51a405ede31394aa139c1935a3e73709"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0009",
+      "files": 6246,
+      "directories": 543,
+      "symlinks": 0,
+      "source_bytes": 131136954,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0009--0001.tar.gz",
+          "bytes": 102854034,
+          "sha256": "83780583f231246bb8fca2013721680dc9c41e51a8e5f3eb584abf5d0f1f559c",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0009--0001.jsonl.gz",
+          "manifest_sha256": "2eddce7700a4c853647bb8204a3209550bc7df686f0a983bdd1539635a94c4e7",
+          "entries": 6789,
+          "source_bytes": 131136954
+        }
+      ],
+      "paths_sha256": "0ba7831f37fc1cefdae533aeb275f4de9ecadfa5afc13407e1ee3289656ed6bb"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0010",
+      "files": 5747,
+      "directories": 436,
+      "symlinks": 0,
+      "source_bytes": 164366237,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0010--0001.tar.gz",
+          "bytes": 137923247,
+          "sha256": "1b3e79a14fe6f4d22190caddfcbf534eb5518f8b23dfbf9b4c7ef4e487e32b2b",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0010--0001.jsonl.gz",
+          "manifest_sha256": "e0be4cdccd4fb3645651c45f690a02d286704479c8b427486510d26d83dbd242",
+          "entries": 6183,
+          "source_bytes": 164366237
+        }
+      ],
+      "paths_sha256": "fb110887b4170c0d1b7f4f270e09f4ee1499212cb6f3bcc1b75aba6bc9b3dffb"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0011",
+      "files": 2883,
+      "directories": 279,
+      "symlinks": 0,
+      "source_bytes": 74543500,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0011--0001.tar.gz",
+          "bytes": 60151607,
+          "sha256": "cb999b3ed2d9a2f3c3c8a54a6129229209ad2d16546f149b314c898a39ccc068",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0011--0001.jsonl.gz",
+          "manifest_sha256": "e510fa8d66855bb0812a714ec93d405bc5a7341bb234e681456ae4a6022e85b9",
+          "entries": 3162,
+          "source_bytes": 74543500
+        }
+      ],
+      "paths_sha256": "dacb7014007efb13b0aca6cfb7993fd89cc841090286c98ddbf9fe96dc8f770c"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0012",
+      "files": 6714,
+      "directories": 545,
+      "symlinks": 0,
+      "source_bytes": 142804361,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0012--0001.tar.gz",
+          "bytes": 112526839,
+          "sha256": "315f4c30d880743a12143ca9c7707593173a701e00a227254b49e116f68c95a7",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0012--0001.jsonl.gz",
+          "manifest_sha256": "74e09f21cf3bd77d2cac8c6c17077812164ce35bea72c00e9ac8c50c603a9cb9",
+          "entries": 7259,
+          "source_bytes": 142804361
+        }
+      ],
+      "paths_sha256": "108bfb3c625805647dc56770e29ecba1e992c1395ffcbcb4f6a85037f7c21aca"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0013",
+      "files": 4757,
+      "directories": 412,
+      "symlinks": 0,
+      "source_bytes": 106317804,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0013--0001.tar.gz",
+          "bytes": 83812318,
+          "sha256": "ab24f33587059a33809c28265da39c3ff18caa532b399c5ee7d6b729a87fad17",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0013--0001.jsonl.gz",
+          "manifest_sha256": "3884da7f4b2ec3a7806c93486c452627856e1edb85ea72f924454ea8ee3c5bb5",
+          "entries": 5169,
+          "source_bytes": 106317804
+        }
+      ],
+      "paths_sha256": "bb2c04ae489f4de175a4e704eca1eabd8a4044ccf9266b6a4d0a2857d8868e88"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0014",
+      "files": 3295,
+      "directories": 265,
+      "symlinks": 0,
+      "source_bytes": 107053934,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0014--0001.tar.gz",
+          "bytes": 91451291,
+          "sha256": "d89a55182517c3314ca9caf8634ed5dea23f94064aaef246fa7fabc8a3c4f656",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0014--0001.jsonl.gz",
+          "manifest_sha256": "5c86dcee10d990f9018198cc103ffa875c7096ab896a2b0050d66b51ccfd40c9",
+          "entries": 3560,
+          "source_bytes": 107053934
+        }
+      ],
+      "paths_sha256": "c4e8eb1d3ef139d6daec82979d618aed1c7efb90d8bcaa7111bf67a31cbeec13"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0015",
+      "files": 3415,
+      "directories": 276,
+      "symlinks": 0,
+      "source_bytes": 97048702,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0015--0001.tar.gz",
+          "bytes": 78639410,
+          "sha256": "7e54fbe6433f6f7bd54cbb492d08e69c260ca24cbd2e8387dd7262e5d85f8c7c",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0015--0001.jsonl.gz",
+          "manifest_sha256": "b9c88b565ac282c68522603f60bba8d2c7df8afea42fb84d6e232dd9a6c4fd8c",
+          "entries": 3691,
+          "source_bytes": 97048702
+        }
+      ],
+      "paths_sha256": "900aef383c0c63c567e21701a94a43e8bd6919a3412e89d3ca5e9fc33aeaba25"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0016",
+      "files": 4580,
+      "directories": 412,
+      "symlinks": 0,
+      "source_bytes": 111083584,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0016--0001.tar.gz",
+          "bytes": 88124276,
+          "sha256": "27973cf542f20247f954c31bf51588533c30376e3f1c26caf518f7e2e90992f3",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0016--0001.jsonl.gz",
+          "manifest_sha256": "1881927adfc31f6e54c9b30622105e65568f52b6bc2ba26b4c13cd96ba4785ad",
+          "entries": 4992,
+          "source_bytes": 111083584
+        }
+      ],
+      "paths_sha256": "68e1bac9f66467b97122ed8ec674b5ef80ee80df1b165c69e89bfd869fad33b6"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0017",
+      "files": 6018,
+      "directories": 497,
+      "symlinks": 0,
+      "source_bytes": 136299928,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0017--0001.tar.gz",
+          "bytes": 109709845,
+          "sha256": "f86a68613fa37ffc48ba5173643fb5b3e8c8c622b2c50625add102275edaa8e6",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0017--0001.jsonl.gz",
+          "manifest_sha256": "f7a386bcbf1505a8bd10b175e8c2b17f20ab07eb4542433420e5609855f44a1d",
+          "entries": 6515,
+          "source_bytes": 136299928
+        }
+      ],
+      "paths_sha256": "38e9dbb9c046d964d44bada0cee929329d830e08a074dc491c0bfe3e7b0088d3"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0018",
+      "files": 3363,
+      "directories": 299,
+      "symlinks": 0,
+      "source_bytes": 86744686,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0018--0001.tar.gz",
+          "bytes": 68898108,
+          "sha256": "8bcb35e3371a1f3e48b036e21456484b4fd58a64b686dbc841bf2afb4bec989a",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0018--0001.jsonl.gz",
+          "manifest_sha256": "653965f193810b8ee7ac69c71bbc5c21f633505c449ef2eb91c81639d57d290e",
+          "entries": 3662,
+          "source_bytes": 86744686
+        }
+      ],
+      "paths_sha256": "ca4fda124a27b4f96551a083e8c4042d48c67cffca13351f3c5c26818b3ee2c2"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0019",
+      "files": 3735,
+      "directories": 354,
+      "symlinks": 0,
+      "source_bytes": 93301198,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0019--0001.tar.gz",
+          "bytes": 73407528,
+          "sha256": "2281981973b1a666a43415436a59f59599114c86cf96109e6ff141e1b80374a4",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0019--0001.jsonl.gz",
+          "manifest_sha256": "c511525a643ad2991e8f550804525f081b6f51ec751b1746af5a052ce4979ff8",
+          "entries": 4089,
+          "source_bytes": 93301198
+        }
+      ],
+      "paths_sha256": "c18bc675ebed8bec195259d79cc997397612ec41b0145de05377c4b61f06edd7"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0020",
+      "files": 9249,
+      "directories": 817,
+      "symlinks": 0,
+      "source_bytes": 211693260,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0020--0001.tar.gz",
+          "bytes": 168382592,
+          "sha256": "d78d276dfd7506ee213b588bb677c8bab1eac3a3ce60fc78397fb4125da79bc5",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0020--0001.jsonl.gz",
+          "manifest_sha256": "49a042c9f71d5581b4beca343723810602fc14f9569209712dc719d64987d978",
+          "entries": 10066,
+          "source_bytes": 211693260
+        }
+      ],
+      "paths_sha256": "41f0f219a1a1b64f70dc4f431a00c8150193ac3faba4cbb666f67b262fce0f53"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0021",
+      "files": 5327,
+      "directories": 432,
+      "symlinks": 0,
+      "source_bytes": 142387102,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0021--0001.tar.gz",
+          "bytes": 115721399,
+          "sha256": "e2a1524a3c76fc212d1a4e92ec8171a69211d3c90e40d7d5a1a11c0870fbb80c",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0021--0001.jsonl.gz",
+          "manifest_sha256": "6fe304aea5e0591f466101caad77efa54324c40936916df5085bb90ce724f6ef",
+          "entries": 5759,
+          "source_bytes": 142387102
+        }
+      ],
+      "paths_sha256": "a3c25fd8ecf18bba3f8ac71c588497e9149ee6d322d18bf6be3e238cfe937a47"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0022",
+      "files": 3131,
+      "directories": 287,
+      "symlinks": 0,
+      "source_bytes": 82716576,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0022--0001.tar.gz",
+          "bytes": 67974894,
+          "sha256": "f4ca0b0e900b635a095b70a2e16f03165cb365488909311a76a07bb840a77c62",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0022--0001.jsonl.gz",
+          "manifest_sha256": "8cd4260daac069327f3a81276293defbf46abebab749926e6545aff4353b006a",
+          "entries": 3418,
+          "source_bytes": 82716576
+        }
+      ],
+      "paths_sha256": "ec1ebe79cbf10375ffa4693cb13b9769cff49a5de246633fd2acbb073308d805"
+    },
+    {
+      "unit": "stage3_instance_full__test__shards__rank_0023",
+      "files": 14730,
+      "directories": 1218,
+      "symlinks": 0,
+      "source_bytes": 345524792,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__shards__rank_0023--0001.tar.gz",
+          "bytes": 270921777,
+          "sha256": "e845dc3668c04d0cd7c86606cef95d405e3e5d2227450b5e0109b4bac36b8aaf",
+          "manifest": "metadata/output_files/stage3_instance_full__test__shards__rank_0023--0001.jsonl.gz",
+          "manifest_sha256": "a343a678d12f9619777175e1cac9ec1a71de5016f880991e930b06935a5c7e77",
+          "entries": 15948,
+          "source_bytes": 345524792
+        }
+      ],
+      "paths_sha256": "07afc16d2c35b8f70731f4c5dc402bad83d614d301f388a48e15280f2d5c6bf7"
+    },
+    {
+      "unit": "stage3_instance_full__test__summary.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 1732,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__test__summary.json--0001.tar.gz",
+          "bytes": 1228,
+          "sha256": "383fb2c67d453f40cdb28ea4b49958143cc7d268ba29e8d7aa0bf0081114ac61",
+          "manifest": "metadata/output_files/stage3_instance_full__test__summary.json--0001.jsonl.gz",
+          "manifest_sha256": "db14884d5f6e5fb0acabdeea38832af41adb76943dadf1d3576d18b80a46dc77",
+          "entries": 1,
+          "source_bytes": 1732
+        }
+      ],
+      "paths_sha256": "ff6298a1cdb4865a8bccbb588185b19d6f1d6aec3d4c7c94c9f3eace9fdd680b"
+    },
+    {
+      "unit": "stage3_instance_full__train__COMPLETE.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 116,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__COMPLETE.json--0001.tar.gz",
+          "bytes": 430,
+          "sha256": "d993cd00587faee678f574f19cbbdb865a792eb290929166b55c7edc4983aa4f",
+          "manifest": "metadata/output_files/stage3_instance_full__train__COMPLETE.json--0001.jsonl.gz",
+          "manifest_sha256": "3fb67fd5998ac2d4f359643c9c2643e59bcf8728a954b4528a0a734ae58fbf80",
+          "entries": 1,
+          "source_bytes": 116
+        }
+      ],
+      "paths_sha256": "230b1c45a523e17c2d27b5b6c22bb4239f2ccd6a58984d9ba4bb94234d49dc33"
+    },
+    {
+      "unit": "stage3_instance_full__train__dataset_index.jsonl",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 258736611,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__dataset_index.jsonl--0001.tar.gz",
+          "bytes": 20832556,
+          "sha256": "7b6de4df837f48cdc09669bf8c8743296dbd4ec8688afdcb387c920b4751f4fd",
+          "manifest": "metadata/output_files/stage3_instance_full__train__dataset_index.jsonl--0001.jsonl.gz",
+          "manifest_sha256": "55c42c5d15c8286fa6f7a357d19ef7da9b984a653304370f05a4e976ec69992f",
+          "entries": 1,
+          "source_bytes": 258736611
+        }
+      ],
+      "paths_sha256": "f21b4d6e8e6b5c64f3d11b05b3a84a8efcfada155686395943af3daef4895e40"
+    },
+    {
+      "unit": "stage3_instance_full__train__launcher_logs",
+      "files": 48,
+      "directories": 27,
+      "symlinks": 0,
+      "source_bytes": 100046844,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__launcher_logs--0001.tar.gz",
+          "bytes": 12328612,
+          "sha256": "133def4c61a14c67d16813acf576573242f53c588aa5bd87a88dd58a9707d003",
+          "manifest": "metadata/output_files/stage3_instance_full__train__launcher_logs--0001.jsonl.gz",
+          "manifest_sha256": "204e691e8e4db404d98045e6b714e7d6932760cb15733396f9290fd75dac8de2",
+          "entries": 75,
+          "source_bytes": 100046844
+        }
+      ],
+      "paths_sha256": "fbbf5b1ffd04c7e6406f1e22ff978a7f02db3b09195183ef8335c49b281f7d24"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0000",
+      "files": 66699,
+      "directories": 5223,
+      "symlinks": 0,
+      "source_bytes": 1775145392,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0000--0001.tar.gz",
+          "bytes": 44774523,
+          "sha256": "f469163198247241bbdbd7c904a083319a4b78053cda0413f76d69d6bbd79506",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0000--0001.jsonl.gz",
+          "manifest_sha256": "1c14f494dee909b2ad977d2d798b614bccfd91e546b1cecf69fa089c40cfeecd",
+          "entries": 20000,
+          "source_bytes": 225610876
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0000--0002.tar.gz",
+          "bytes": 520909620,
+          "sha256": "74517e24430ca8e9f0e665529c05b39b8bd372578fa626a7c8c81ae6909ee719",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0000--0002.jsonl.gz",
+          "manifest_sha256": "63d4dc005410e07451c8cdfc342bd5646077e87e2fa95cf3754da6185a651a41",
+          "entries": 17483,
+          "source_bytes": 536861232
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0000--0003.tar.gz",
+          "bytes": 532687276,
+          "sha256": "a1068cd9ae509b42a19065b6793068fc1a254d3c48c3b35ef1026a89c5de8ead",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0000--0003.jsonl.gz",
+          "manifest_sha256": "cdaedc215eeb9de9459320ac6006bbe0c6213be819f4a2ca6e2e46c6508e5b3f",
+          "entries": 16168,
+          "source_bytes": 536866547
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0000--0004.tar.gz",
+          "bytes": 303710769,
+          "sha256": "358d11d9fd6628242ba93e921a910fa3501bbe9ebac198b132373c90423bce51",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0000--0004.jsonl.gz",
+          "manifest_sha256": "8ed444f41faf12c92c5d8c9a25abc3b793ff6989565f21fa5ca71936b94919c0",
+          "entries": 18271,
+          "source_bytes": 475806737
+        }
+      ],
+      "paths_sha256": "fd9728d3835c4a18371ba173b7fb4579a28dd5edf6cfc0e79c9a70cc8d52380d"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0001",
+      "files": 36912,
+      "directories": 2978,
+      "symlinks": 0,
+      "source_bytes": 932840681,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0001--0001.tar.gz",
+          "bytes": 260143311,
+          "sha256": "831b54a06c7201b0d479dd152f7e6c090ccc51699d567c00284db11632a3deb8",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0001--0001.jsonl.gz",
+          "manifest_sha256": "790887c8d8013410baae3d8cad39d295c80674891aaf1443c9e1f4b0cbdefd97",
+          "entries": 20000,
+          "source_bytes": 366553218
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0001--0002.tar.gz",
+          "bytes": 445720104,
+          "sha256": "2ec86860a7a97d2110886ddb1f5720a7c4700e8b7cdc041491629906e2b818a4",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0001--0002.jsonl.gz",
+          "manifest_sha256": "7b21657ccaa76b6018d605eb0152b263e1fc79f44c531d7726ba9d6603739add",
+          "entries": 19887,
+          "source_bytes": 483828787
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0001--0003.tar.gz",
+          "bytes": 25873862,
+          "sha256": "ffc21d00179b0d3804c949a49b6463139f77db2b3e64b6c2a935c423b0dfe307",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0001--0003.jsonl.gz",
+          "manifest_sha256": "4519c047efcaf3cb1c08d20e045fa5318a10849710390ca43d57470cec080275",
+          "entries": 3,
+          "source_bytes": 82458676
+        }
+      ],
+      "paths_sha256": "a6e79a0043ed033b5dcefd459f16a7373e70fa804178ad20a20600f914c9dd14"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0002",
+      "files": 34357,
+      "directories": 2771,
+      "symlinks": 0,
+      "source_bytes": 859363461,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0002--0001.tar.gz",
+          "bytes": 284776901,
+          "sha256": "50bf2a96a7b53230c9d40a923d1b42854910131ca307b70186da8428ae1d5fc9",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0002--0001.jsonl.gz",
+          "manifest_sha256": "9f4acbf4426e4eb4d9d77391b8bf38055d621703ed526ee9c44fb3b0f9b2a651",
+          "entries": 20000,
+          "source_bytes": 383718596
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0002--0002.tar.gz",
+          "bytes": 387705072,
+          "sha256": "b19d2c8009875b8b937c0b5b32009e52ba7a834ef0e6203f5b96b61a7b936fa1",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0002--0002.jsonl.gz",
+          "manifest_sha256": "2097065bc0cd43bdc9f4ff6adef8c673692910d9ba8f1901dffd7bbafd50388a",
+          "entries": 17128,
+          "source_bytes": 475644865
+        }
+      ],
+      "paths_sha256": "c4e5c4310049dcfa2c12f47800ac52bbeee724396b347115c59f810926fb4208"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0003",
+      "files": 37553,
+      "directories": 3140,
+      "symlinks": 0,
+      "source_bytes": 960362615,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0003--0001.tar.gz",
+          "bytes": 258368739,
+          "sha256": "24e13c153addffb76991c03830077d151dd513e95fc7edce2ad8a2007bd85cbd",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0003--0001.jsonl.gz",
+          "manifest_sha256": "bb15cdc54a201cf1528a5d8f9968edb4216ce9567953ac96a9ab1f4cfb569b10",
+          "entries": 20000,
+          "source_bytes": 364891221
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0003--0002.tar.gz",
+          "bytes": 478016970,
+          "sha256": "c35beea9ffb42b0ac229d041011606a9b4fe4a8d22e0562edbed086e8e37159d",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0003--0002.jsonl.gz",
+          "manifest_sha256": "a9ae7759be90ac4cc2525a196d0a3a8ae0f3aac2a13f69a72ce4087dc840108f",
+          "entries": 20000,
+          "source_bytes": 509600808
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0003--0003.tar.gz",
+          "bytes": 25274854,
+          "sha256": "b2131a2ab3d3e5a21b0e85b33754a53bf7b5f74f528d5e7a90d33f83f1b54dbd",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0003--0003.jsonl.gz",
+          "manifest_sha256": "9041ba1ca5af4f28df5482d0aefa9fc9d73f832eb38611de04c4b97d30422a5d",
+          "entries": 693,
+          "source_bytes": 85870586
+        }
+      ],
+      "paths_sha256": "418e310fa79f8fb47125c7ac6989b2c005802de3ffb01037eaa122ff5878cd24"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0004",
+      "files": 31754,
+      "directories": 2538,
+      "symlinks": 0,
+      "source_bytes": 815265428,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0004--0001.tar.gz",
+          "bytes": 327488507,
+          "sha256": "ee849dcba13c3f70115f3f0c14cf736a86cc75fd078ea76fc526d8563d493193",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0004--0001.jsonl.gz",
+          "manifest_sha256": "977be99aba51db2f16b80518d40700cee9930f1cbc0e8e6721d0d9fc92e998bc",
+          "entries": 20000,
+          "source_bytes": 419120193
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0004--0002.tar.gz",
+          "bytes": 316665855,
+          "sha256": "af5d35f3b55f09b3686f1bd8aa5874f217e1eabdc6da0a94e2b81ad1d51c728d",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0004--0002.jsonl.gz",
+          "manifest_sha256": "d1f889677848a3894fc8d1a155ddf3315e3fcd760d3fdd373e6102d99a0d9aec",
+          "entries": 14292,
+          "source_bytes": 396145235
+        }
+      ],
+      "paths_sha256": "18ffe71e9a5a4e8463b7a0cdeb80a232e230bf7c2727660bf373e0d33d7207d6"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0005",
+      "files": 50511,
+      "directories": 4027,
+      "symlinks": 0,
+      "source_bytes": 1298409473,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0005--0001.tar.gz",
+          "bytes": 143939867,
+          "sha256": "7f11af8d4e8397c8119d415a17872903619756b110697d3c693a84eba0c27343",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0005--0001.jsonl.gz",
+          "manifest_sha256": "46c856fe9ca1fdde32f62f2dd542b30b3574b3d0952d2e46247f146a41c0b265",
+          "entries": 20000,
+          "source_bytes": 288864055
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0005--0002.tar.gz",
+          "bytes": 532535327,
+          "sha256": "44c649d61fb404de9406e5d76e17c53b9fa7fd57a257e951079de3389ed44907",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0005--0002.jsonl.gz",
+          "manifest_sha256": "d5def2245638f93d54089f6e672ae9193bb5721455217319633b5c1113c4ed12",
+          "entries": 16675,
+          "source_bytes": 536796955
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0005--0003.tar.gz",
+          "bytes": 343847470,
+          "sha256": "205fd37fb42495a94e05aecd78c374e444438b86afc42da72a9c13e3e74d4f90",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0005--0003.jsonl.gz",
+          "manifest_sha256": "05f444e4c95de1b0864c18698e98a6aa3068ac34fbfceafb5d2c47158d8d586e",
+          "entries": 17863,
+          "source_bytes": 472748463
+        }
+      ],
+      "paths_sha256": "5edfbd7164cd2f348b0a972b67353caacdefd5105b792ace8dcc0900207b5ef5"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0006",
+      "files": 41318,
+      "directories": 3255,
+      "symlinks": 0,
+      "source_bytes": 1088859170,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0006--0001.tar.gz",
+          "bytes": 248976213,
+          "sha256": "68600047744c1131e9d45d94d61efbbf6d95ed08eeb3bfabb31029cfb0fcb4a0",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0006--0001.jsonl.gz",
+          "manifest_sha256": "b6d7ccb1db8a4c7b8a03d4d19f566004648071626e42e6e6e0187917d75fa839",
+          "entries": 20000,
+          "source_bytes": 368752527
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0006--0002.tar.gz",
+          "bytes": 532429054,
+          "sha256": "063af9a4313b618df0449e08b5396a1bb09391d4cf12d73c364873e4b337e3a0",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0006--0002.jsonl.gz",
+          "manifest_sha256": "dcf1a37aa816e6e6312f4124857fc772c779779ad9dac64fe95a062e0fde5061",
+          "entries": 16775,
+          "source_bytes": 536829803
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0006--0003.tar.gz",
+          "bytes": 77623090,
+          "sha256": "3f68c7c016a18e628aaf5625a26a72dec50446d3988e874e3ac4a68192b4bd3a",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0006--0003.jsonl.gz",
+          "manifest_sha256": "cd2cd2174d2ae7caffd1c4f0b70b3251741aa4f9c3bfc213a3d40e749c7233db",
+          "entries": 7798,
+          "source_bytes": 183276840
+        }
+      ],
+      "paths_sha256": "edb1c1448cdb7673488672df703741aec6325c44d018b25ba05ce099dbb41076"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0007",
+      "files": 43044,
+      "directories": 3565,
+      "symlinks": 0,
+      "source_bytes": 1033640449,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0007--0001.tar.gz",
+          "bytes": 185021295,
+          "sha256": "6c61d74a65e33b9b98d3383ef71bc1293469839346ade9efc2325d760012570e",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0007--0001.jsonl.gz",
+          "manifest_sha256": "a01ecda6bf8bcf96c51d71a01673e5d3b04bbfda462a1a424642900fc1b9724c",
+          "entries": 20000,
+          "source_bytes": 306157282
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0007--0002.tar.gz",
+          "bytes": 532377687,
+          "sha256": "8321a31f9fc0504eea0c657ac5c23a6031a07ff03c3c06fc74e70b093d6d6b1b",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0007--0002.jsonl.gz",
+          "manifest_sha256": "66091ba9ddef113ce9f86801795f29972ba89614d92cae6653770bf1ac1ef742",
+          "entries": 17372,
+          "source_bytes": 536827623
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0007--0003.tar.gz",
+          "bytes": 89469584,
+          "sha256": "a95f0b0d744211c5da193d1065dbef26ae273fb46829b72f948fe94a6d67888d",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0007--0003.jsonl.gz",
+          "manifest_sha256": "c6399d557a37485220b403735d66e9faa04dd89c6e43f8cc19dd7cd93fd01e6d",
+          "entries": 9237,
+          "source_bytes": 190655544
+        }
+      ],
+      "paths_sha256": "6e9d0a887870f00970fa0d832537e0f42b75069c717369af1ac94b12c7b38343"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0008",
+      "files": 44132,
+      "directories": 3616,
+      "symlinks": 0,
+      "source_bytes": 1128012600,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0008--0001.tar.gz",
+          "bytes": 196883481,
+          "sha256": "fe0c2b3d881bcd25584109009be56b4e785c1f4e77d4a0f1ba35fd279c443e3d",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0008--0001.jsonl.gz",
+          "manifest_sha256": "de6e3e1e65bc15a8ac5c066ca621db2e000703704e1e2875beaa73d796091273",
+          "entries": 20000,
+          "source_bytes": 322255666
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0008--0002.tar.gz",
+          "bytes": 532801001,
+          "sha256": "a14f2bd37295941f66ebdc0077331772b96f6dec4369885cbfbefbd8a54ac881",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0008--0002.jsonl.gz",
+          "manifest_sha256": "aafa6c0ca08b4057cbb3460618f6db133e762d6fa7cb7df4f7b796559b8a11b9",
+          "entries": 16465,
+          "source_bytes": 536796500
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0008--0003.tar.gz",
+          "bytes": 160571459,
+          "sha256": "70184374bc8f3e200590575a07e02ef7ebc3e7e73a98c9654b3636ab7a8885e5",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0008--0003.jsonl.gz",
+          "manifest_sha256": "19a8c7b27cb8edffbd2b441a12174e1f122ef1c6c67b7f266a22cff30f246723",
+          "entries": 11283,
+          "source_bytes": 268960434
+        }
+      ],
+      "paths_sha256": "91fdee75abf7f3f10f24d237a75c7bf7d862e559247ecc9cc941c85ced4659fb"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0009",
+      "files": 51863,
+      "directories": 4213,
+      "symlinks": 0,
+      "source_bytes": 1385701335,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0009--0001.tar.gz",
+          "bytes": 133642444,
+          "sha256": "aa407fada8b17e4c68c7aff4f25eaf2de9d896828b0c85ffc26fa1af5e5e52d1",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0009--0001.jsonl.gz",
+          "manifest_sha256": "436d929cf8484c18135fb9d457f4335af915f0f201250c02db6d676e122939ce",
+          "entries": 20000,
+          "source_bytes": 281706307
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0009--0002.tar.gz",
+          "bytes": 532891549,
+          "sha256": "13e0b5b05e282d2bed4b2722c40bd8825c3ea88d3df1d9e92dbf68e5d69008ff",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0009--0002.jsonl.gz",
+          "manifest_sha256": "4402d66b833325a655aee67c8ccbabf966a75fbae7f4e08ec9c9f9c56dc12b74",
+          "entries": 16191,
+          "source_bytes": 536834931
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0009--0003.tar.gz",
+          "bytes": 396979200,
+          "sha256": "e53e06aa354fbd9e70ff9ee6080163f9ecf90f382f974a0d8b8c2681737781b2",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0009--0003.jsonl.gz",
+          "manifest_sha256": "7b18871f248fd7922cd82a9d0bd42efa95d478f3ae0704bda1df040d21432146",
+          "entries": 19882,
+          "source_bytes": 447769922
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0009--0004.tar.gz",
+          "bytes": 37638380,
+          "sha256": "f364018317a51ba45010ae27b9afcc87162b255b9e794fc26120d0b43b811519",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0009--0004.jsonl.gz",
+          "manifest_sha256": "1f0f0bb514bc73ffde237a3dead44ebcec1024108330760b6829eb907bc9be7f",
+          "entries": 3,
+          "source_bytes": 119390175
+        }
+      ],
+      "paths_sha256": "c3b0b6f7372286be4127be4749dbcbfb7a43c2c82cdcc1de793cd29eaefe84e3"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0010",
+      "files": 35246,
+      "directories": 2744,
+      "symlinks": 0,
+      "source_bytes": 866428195,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0010--0001.tar.gz",
+          "bytes": 266221719,
+          "sha256": "6020574f1e9dbad98f869f89c3e7d48b5a60f6868ca2e55a32aa1794cab34bed",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0010--0001.jsonl.gz",
+          "manifest_sha256": "49a11ef42fc88ce3b7d7a1fddfb1cf735dbe90395f18656630a727192ffaebc3",
+          "entries": 20000,
+          "source_bytes": 370044122
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0010--0002.tar.gz",
+          "bytes": 402999139,
+          "sha256": "7cb35208bc19d80b7bac7ff7881743ca7db135236a801c40ffc24f5cca59da2a",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0010--0002.jsonl.gz",
+          "manifest_sha256": "e0a8287ce9c4fddfa2557c60ce31a6c7826845f35d2e4c3a06cf366c75fd606b",
+          "entries": 17990,
+          "source_bytes": 496384073
+        }
+      ],
+      "paths_sha256": "272f2c70f45f6ede6ee5d8fa25c8b66bba327b4be6e174a031a1115e5079954b"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0011",
+      "files": 43953,
+      "directories": 3597,
+      "symlinks": 0,
+      "source_bytes": 1093944946,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0011--0001.tar.gz",
+          "bytes": 191712090,
+          "sha256": "40631fa6ca6bac1f1c0ac2c29d4423c11c52be3f5e1c6cd5b16af089f56d5c0e",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0011--0001.jsonl.gz",
+          "manifest_sha256": "c6af78925d7ff2e03104d039c9c3a8e1c3ecb761cd7c0f7189ff2c9fe6f8d7b6",
+          "entries": 20000,
+          "source_bytes": 316607662
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0011--0002.tar.gz",
+          "bytes": 532468981,
+          "sha256": "b3e5258ee42d0ed447a56a557eede0edf5957e0c57544305334b0ad7c80d0720",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0011--0002.jsonl.gz",
+          "manifest_sha256": "7ea56057b4f66fc7888de6d60fa365b9e96410d11fb6fb2520975f25691dc083",
+          "entries": 17162,
+          "source_bytes": 536811125
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0011--0003.tar.gz",
+          "bytes": 132572006,
+          "sha256": "843a3f8f1586a091b11785e68b6ef2a78d8508c76dfee4efaddb10f0e5243720",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0011--0003.jsonl.gz",
+          "manifest_sha256": "d4f2825a65bd4134c5cdaf6cad7b3f86ccaeb558b8c87bc0a3f2d0dbfb4648c4",
+          "entries": 10388,
+          "source_bytes": 240526159
+        }
+      ],
+      "paths_sha256": "32c21440cc5c725182d263f282644ee830a33057662e4fa56719cb648ae26fa7"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0012",
+      "files": 35687,
+      "directories": 2916,
+      "symlinks": 0,
+      "source_bytes": 896168823,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0012--0001.tar.gz",
+          "bytes": 273234717,
+          "sha256": "c0a8d64fcaf23c24cf25f993f03456611b05b75cfd56061e374fa6f46b8be0d9",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0012--0001.jsonl.gz",
+          "manifest_sha256": "171d9d2355026d83e1dcf3f8182f06013f5166ca3da144a7405e16b092e971d2",
+          "entries": 20000,
+          "source_bytes": 376527248
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0012--0002.tar.gz",
+          "bytes": 429772629,
+          "sha256": "886765c570572c3583072c43cc19013b94428ba5c330e99b54edad6349bdda0e",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0012--0002.jsonl.gz",
+          "manifest_sha256": "e848808a1b48fe13bd9a737bb297baec163091eb12275a597fead96437c3a193",
+          "entries": 18603,
+          "source_bytes": 519641575
+        }
+      ],
+      "paths_sha256": "36db49553010fb14dde32ded2832d20298bd23210080b8e216aeb66a791453b5"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0013",
+      "files": 54524,
+      "directories": 4369,
+      "symlinks": 0,
+      "source_bytes": 1434617694,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0013--0001.tar.gz",
+          "bytes": 93907136,
+          "sha256": "37621505312bbe383caac323580b96050aebb53085e5eeeecb6d137a0ecb7734",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0013--0001.jsonl.gz",
+          "manifest_sha256": "55c8f3fc3360eb9d02c7e799fc1d272a14568c1e58507b507955c43c6f441a49",
+          "entries": 20000,
+          "source_bytes": 253981093
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0013--0002.tar.gz",
+          "bytes": 532704468,
+          "sha256": "c22b84dfda6f376de88da7fe3520c544acfa0677ef5e58f16189f4d991492663",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0013--0002.jsonl.gz",
+          "manifest_sha256": "36b09ffc1a073bbf7f2f85e962b77fdcc9acaccd4885c5d1aaefb9c3a7092546",
+          "entries": 16101,
+          "source_bytes": 536869832
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0013--0003.tar.gz",
+          "bytes": 454507089,
+          "sha256": "8b1a048304485be95ac517074ec0e05a36dc2b0b842d7c247eb2a4e4b4ca447e",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0013--0003.jsonl.gz",
+          "manifest_sha256": "c1f1fe8745035f2b6de649a621b02c322e4851dcb161e8764cd0af345a2057ad",
+          "entries": 20000,
+          "source_bytes": 480968458
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0013--0004.tar.gz",
+          "bytes": 45987661,
+          "sha256": "e40dceacbafe3be1b3994151eba9335acd2dbeea5572f70dddce0ad2970ea90a",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0013--0004.jsonl.gz",
+          "manifest_sha256": "fbcc53dfb47d8ca8245326c419eae386e20b59243a977cca45ed3863c9abe8f7",
+          "entries": 2792,
+          "source_bytes": 162798311
+        }
+      ],
+      "paths_sha256": "e494be7d661b30bd4fb1d1cbe02e89fd39e22604896f1d0e427d52e75416b3f9"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0014",
+      "files": 29992,
+      "directories": 2472,
+      "symlinks": 0,
+      "source_bytes": 767041182,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0014--0001.tar.gz",
+          "bytes": 344407551,
+          "sha256": "1118a79ad228917bc41a70bebc64c3ebe503e5d53fabb3ce1474024170d4f13d",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0014--0001.jsonl.gz",
+          "manifest_sha256": "34dfb9b21a3bb0b5dc399129b48914a1f5a5805ff71b27611b34f9bac19b35b3",
+          "entries": 20000,
+          "source_bytes": 431630635
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0014--0002.tar.gz",
+          "bytes": 260517812,
+          "sha256": "57f34ecd7cca56b070860b913be02eab20b24955dc4cd0fdc2a0c6b6018df969",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0014--0002.jsonl.gz",
+          "manifest_sha256": "589164cdfeb4467978ed92cad719eca7c6b177209795cee11f65307b74b80afe",
+          "entries": 12464,
+          "source_bytes": 335410547
+        }
+      ],
+      "paths_sha256": "a8d9cdefb72981f048ee85ef0a25c5165425574a617493f6d09611ccbb98cab9"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0015",
+      "files": 41252,
+      "directories": 3237,
+      "symlinks": 0,
+      "source_bytes": 1159105065,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0015--0001.tar.gz",
+          "bytes": 271874790,
+          "sha256": "261923961f43ad45b4357c2ddb75777c55db4aa448e7dfad98ac7613c445aee3",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0015--0001.jsonl.gz",
+          "manifest_sha256": "3fb49389d5c1257226c44c4f15cdfe667bce61cabf4fb205fe1d44c5802acaa2",
+          "entries": 20000,
+          "source_bytes": 388314213
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0015--0002.tar.gz",
+          "bytes": 533091898,
+          "sha256": "5a2a78004df72950270ffed0f74afbd1b769727407111445ce53b79130fa2efd",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0015--0002.jsonl.gz",
+          "manifest_sha256": "12a6522adb8e8951bf479e1c2f52f5f9b78f0c5b2a51083956c1d66cc37ce1ff",
+          "entries": 15323,
+          "source_bytes": 536840026
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0015--0003.tar.gz",
+          "bytes": 132496499,
+          "sha256": "72adb4fe95fa9b15caadd762194eb865101d0513941edcca10a083d215ab2c9c",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0015--0003.jsonl.gz",
+          "manifest_sha256": "e99657d544baeae4b80eddc3029c98d0260c234bfe668aedd4b474f361478723",
+          "entries": 9166,
+          "source_bytes": 233950826
+        }
+      ],
+      "paths_sha256": "5ca7b08a932363d613b4ea64262f39b18bd2f107c2f6f89657a75f184f32cc97"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0016",
+      "files": 39711,
+      "directories": 3381,
+      "symlinks": 0,
+      "source_bytes": 991818620,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0016--0001.tar.gz",
+          "bytes": 218796500,
+          "sha256": "03d31f131f00daeac8da9a8ad86d3ccbdfd91cd32499a703324e3f12d11dd518",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0016--0001.jsonl.gz",
+          "manifest_sha256": "027910cce742a7e0c068ad1da833b525606da2fcd61a7efba260e7905af8df24",
+          "entries": 20000,
+          "source_bytes": 333249896
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0016--0002.tar.gz",
+          "bytes": 524694862,
+          "sha256": "0317016a0b0de1cf3ced8924492c5d9009d4895c0cf63edbcea8562080bf1daa",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0016--0002.jsonl.gz",
+          "manifest_sha256": "0b366c8c804aba4c95283af83d14e54f39223fb0fb62562a2f0d88afb449156f",
+          "entries": 20000,
+          "source_bytes": 536501425
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0016--0003.tar.gz",
+          "bytes": 32547165,
+          "sha256": "22f3cb9d5a55fb195763caa9cc53cc30efe78ee84ac38ed05a20094dc6cf50e9",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0016--0003.jsonl.gz",
+          "manifest_sha256": "a03e82b7282e436bd036731e25fb34ba34120194107f71d742d5e2eff054948e",
+          "entries": 3092,
+          "source_bytes": 122067299
+        }
+      ],
+      "paths_sha256": "31e19842e1aaea6f333235c7100acc93723f770296c3d4d54aa687b115222637"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0017",
+      "files": 49097,
+      "directories": 3926,
+      "symlinks": 0,
+      "source_bytes": 1220108541,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0017--0001.tar.gz",
+          "bytes": 140612902,
+          "sha256": "2b524506a2ffdb1cad4bf4e0196fb9f95c3e6935c479f82693b386f452d5a79c",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0017--0001.jsonl.gz",
+          "manifest_sha256": "93bf0573f7c485dbe72681ece1fba395240c3b00b938876b1dd7c950e52cf14c",
+          "entries": 20000,
+          "source_bytes": 278876695
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0017--0002.tar.gz",
+          "bytes": 532470329,
+          "sha256": "bed114e8f6d1491f4827e1131c4ba6a2a08939748cadae37a47f09dcb118c257",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0017--0002.jsonl.gz",
+          "manifest_sha256": "229ba47a12758db3bc254fb13f6d19ce5a3ce143446a880bfc2e5b8f86e03118",
+          "entries": 16922,
+          "source_bytes": 536786974
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0017--0003.tar.gz",
+          "bytes": 284697749,
+          "sha256": "c87957462ad34a839b3873df5278b51338cd54965ddf6ec241f1b85e9ced924c",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0017--0003.jsonl.gz",
+          "manifest_sha256": "8eb5ffe360f1b25f9178a5f39491ab3aad5741160338c2895354cf1af5c0eec1",
+          "entries": 16101,
+          "source_bytes": 404444872
+        }
+      ],
+      "paths_sha256": "c28daf67a10709c4704ef05044af7383fc02d108dbf5ffed62a1114c16e43369"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0018",
+      "files": 45497,
+      "directories": 3668,
+      "symlinks": 0,
+      "source_bytes": 1197477630,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0018--0001.tar.gz",
+          "bytes": 178407717,
+          "sha256": "cd723c070eb66e2b522b256da3eae40c706e3eba899adc9596c1776ddbe96124",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0018--0001.jsonl.gz",
+          "manifest_sha256": "3947f215e7f0a8f1a7fc3343c7da306eb0c5497469f306f59ef460eeb0e43a06",
+          "entries": 20000,
+          "source_bytes": 309275825
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0018--0002.tar.gz",
+          "bytes": 533086221,
+          "sha256": "bdfa9b5d3726d062d24f03bcdde5c29ddfd8cb4f80009d5b2c8b0db13cd25739",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0018--0002.jsonl.gz",
+          "manifest_sha256": "deae085ab11950056c267defe63d0dc15b65031ec53f1d2ff0f6eab24011eae5",
+          "entries": 15590,
+          "source_bytes": 536850431
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0018--0003.tar.gz",
+          "bytes": 236312102,
+          "sha256": "15987424ba287a7f8ce96a9e8505c5735979452f8b238a5a425f55871c3e2786",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0018--0003.jsonl.gz",
+          "manifest_sha256": "fdaa90e30875abe219d67fd6c7b29f2d114aa5bda0bac6ec8b2e31c237714f82",
+          "entries": 13575,
+          "source_bytes": 351351374
+        }
+      ],
+      "paths_sha256": "00cff6287e891ff5e757cfe48b056d6c63e98054eeedb3185cd68c93ec9bf027"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0019",
+      "files": 38941,
+      "directories": 3138,
+      "symlinks": 0,
+      "source_bytes": 998918388,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0019--0001.tar.gz",
+          "bytes": 252869559,
+          "sha256": "9fa019e17f7045d6dfaf2193709b85ed9d10ffe733b8ea710b95396ad991445a",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0019--0001.jsonl.gz",
+          "manifest_sha256": "1267e32f770fde3263010b0ac6a5cba224dc4849bcb4597eef6408b1d9079ebc",
+          "entries": 20000,
+          "source_bytes": 366023843
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0019--0002.tar.gz",
+          "bytes": 501984445,
+          "sha256": "b1e26214e154a6b8c333416bda02c3320b34b647e181f5f28bf28c63653184d7",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0019--0002.jsonl.gz",
+          "manifest_sha256": "aabe3a9a11d4165345c38b689deb7ab0b073aa316aa2a155f5ab2a2c52e01dd0",
+          "entries": 20000,
+          "source_bytes": 521280134
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0019--0003.tar.gz",
+          "bytes": 30939732,
+          "sha256": "3147003e4343cf5a07cc82a9a977e3d55fce41770fad4defa1a9fb9b617137b0",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0019--0003.jsonl.gz",
+          "manifest_sha256": "f0ff768bd769b6952d91dfcac3d8aea0f6d0e1d265bb315f9c25f39c7c94814f",
+          "entries": 2079,
+          "source_bytes": 111614411
+        }
+      ],
+      "paths_sha256": "e471bc7649bcf57d0d895d4e9f8193bad4069d5635d82b6c0eb578ac0ea89ba5"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0020",
+      "files": 42134,
+      "directories": 3284,
+      "symlinks": 0,
+      "source_bytes": 1079155351,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0020--0001.tar.gz",
+          "bytes": 231459858,
+          "sha256": "597c5a69f86207d916d4a46e0ed17ea2b93e53929cb340ef7151eff162ebcc45",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0020--0001.jsonl.gz",
+          "manifest_sha256": "3d0028c3915d8a60d0082496fb3051d85dafcd6970d468154b2063533e71129c",
+          "entries": 20000,
+          "source_bytes": 348240086
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0020--0002.tar.gz",
+          "bytes": 532551553,
+          "sha256": "f2e0b16b6f35d59b8f17e1321316f2996e3dfa58bbb90da879783fd1990777c0",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0020--0002.jsonl.gz",
+          "manifest_sha256": "3d39a6cb6764ebfb7e8bcc67ae4647e4f75e863667f1deb1af41bd4453a1b5af",
+          "entries": 16671,
+          "source_bytes": 536813172
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0020--0003.tar.gz",
+          "bytes": 94794720,
+          "sha256": "4ba9ea157c28ea3dde22d42a1e2a3b4ecf20068d3d505b0387cfef55894eb109",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0020--0003.jsonl.gz",
+          "manifest_sha256": "579a4a18bda7b724a7c00e40c769f9dff5bb20b628fc4063f780ad4990ba12d4",
+          "entries": 8747,
+          "source_bytes": 194102093
+        }
+      ],
+      "paths_sha256": "8164351fbfe356bffaead10e36f337a3029aff113029d66186488199017e7cd5"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0021",
+      "files": 50735,
+      "directories": 4057,
+      "symlinks": 0,
+      "source_bytes": 1286487024,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0021--0001.tar.gz",
+          "bytes": 128826477,
+          "sha256": "e2e43ee014a0396c5d5b5d119c015faeb2b738f74fab9f01c3276d93ea602649",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0021--0001.jsonl.gz",
+          "manifest_sha256": "6cee43b3b3a82d9301e4ff06da64b7c6f2ba0481c257c90f008e25e0a54f1a84",
+          "entries": 20000,
+          "source_bytes": 277776563
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0021--0002.tar.gz",
+          "bytes": 532577630,
+          "sha256": "407239ecc4cb042ecdbf4198b8f1a4c23e0df3c502bd0bba6da027edd4722a4c",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0021--0002.jsonl.gz",
+          "manifest_sha256": "72f6784d06787c4989215d48890fd211749871588d93ccea7ef5d932fd6a8533",
+          "entries": 16947,
+          "source_bytes": 536861898
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0021--0003.tar.gz",
+          "bytes": 339167045,
+          "sha256": "b0f0e0fa234521182784a99e8118b176ec0d0d56683693ce402daa877c78a40f",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0021--0003.jsonl.gz",
+          "manifest_sha256": "fd0df0424c2d1fc586e4563b4c24b43e4b405e869eb9859af78b0b2c1eb44fc9",
+          "entries": 17845,
+          "source_bytes": 471848563
+        }
+      ],
+      "paths_sha256": "783b6bb40a9489319c0b76ea82f2e5df7e47cb61f0ef09983fd2e7e359885b29"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0022",
+      "files": 27581,
+      "directories": 2317,
+      "symlinks": 0,
+      "source_bytes": 673006843,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0022--0001.tar.gz",
+          "bytes": 343392387,
+          "sha256": "88dfb9ae871fe0aa8323ee208ce87c81173e64cf4bc855f138e110dfd84230ee",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0022--0001.jsonl.gz",
+          "manifest_sha256": "3a5054f66759940ce7677e372328d95abaf030412d80479b88240fbd5a684ba1",
+          "entries": 20000,
+          "source_bytes": 421949330
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0022--0002.tar.gz",
+          "bytes": 185505513,
+          "sha256": "5dbd010e9652d5269ec1f6c01c04fe635da6cb593b321fca71b9e629fb00fad6",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0022--0002.jsonl.gz",
+          "manifest_sha256": "ade2f7bc53de832448057def86bfc065c1a250cf2c751b713a584af6c2f5b267",
+          "entries": 9898,
+          "source_bytes": 251057513
+        }
+      ],
+      "paths_sha256": "23a8e4ac034f35749838e0cd296c0301e289892a06660c855a644eb87a9b886d"
+    },
+    {
+      "unit": "stage3_instance_full__train__shards__rank_0023",
+      "files": 30861,
+      "directories": 2542,
+      "symlinks": 0,
+      "source_bytes": 780118651,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0023--0001.tar.gz",
+          "bytes": 331045021,
+          "sha256": "b5bd106d94c47a77168f08f8e873552776d535c5e2d28263904dcc16ce92e34c",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0023--0001.jsonl.gz",
+          "manifest_sha256": "f6595b87f5dfa5d006a7fc0cb47c9f13d68c1707fed240181671af1c458ab87d",
+          "entries": 20000,
+          "source_bytes": 419755907
+        },
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__shards__rank_0023--0002.tar.gz",
+          "bytes": 286305921,
+          "sha256": "874e03ec8d0aec095cc301af21ab8a044a34fa1ec9fbd9607da1a9930575ddd5",
+          "manifest": "metadata/output_files/stage3_instance_full__train__shards__rank_0023--0002.jsonl.gz",
+          "manifest_sha256": "16472ccb05578fd526c23052dce7e6eababa928b7fc2cd5da96fd78f8128319e",
+          "entries": 13403,
+          "source_bytes": 360362744
+        }
+      ],
+      "paths_sha256": "f2611258f9369e4bfc68b1be6536f5a9fa4e155824f1a75810fc16825b4109b9"
+    },
+    {
+      "unit": "stage3_instance_full__train__summary.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 1736,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__train__summary.json--0001.tar.gz",
+          "bytes": 1220,
+          "sha256": "176c9e9d1db5044b2e1ac6176d42094a95e28a8ad1b3d46519cc82a6e51cd966",
+          "manifest": "metadata/output_files/stage3_instance_full__train__summary.json--0001.jsonl.gz",
+          "manifest_sha256": "643b31d8ed1ad3ac6dc75182a82c9b82ab1ab90ecfe3fddbe62added363d8125",
+          "entries": 1,
+          "source_bytes": 1736
+        }
+      ],
+      "paths_sha256": "711a8b68e5e868f622dca39d563146740da27e5a4e23c4be55008eb27bf07960"
+    },
+    {
+      "unit": "stage3_instance_full__val__COMPLETE.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 116,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__COMPLETE.json--0001.tar.gz",
+          "bytes": 430,
+          "sha256": "34f7487cea7cd820d28822d20c718404966c084f7147404c0b53a31b6d140942",
+          "manifest": "metadata/output_files/stage3_instance_full__val__COMPLETE.json--0001.jsonl.gz",
+          "manifest_sha256": "2d97c1f88c031c293b6acab65727c8aeecf1bcb6add885e472ee08150d5c6dc8",
+          "entries": 1,
+          "source_bytes": 116
+        }
+      ],
+      "paths_sha256": "07d3b26fc28013c0acaa978df443d184384ea0b7440b8e90f43aa2204e4d2931"
+    },
+    {
+      "unit": "stage3_instance_full__val__dataset_index.jsonl",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 47717018,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__dataset_index.jsonl--0001.tar.gz",
+          "bytes": 3819269,
+          "sha256": "31baef36984c1f665f5821e9a082debabaa4a5bff554897da65ca183dd2d7ba3",
+          "manifest": "metadata/output_files/stage3_instance_full__val__dataset_index.jsonl--0001.jsonl.gz",
+          "manifest_sha256": "4824900d36763419d5e89dbd94143ec3578914ce9fcd58bfbd739c5ddb1548b5",
+          "entries": 1,
+          "source_bytes": 47717018
+        }
+      ],
+      "paths_sha256": "bb8101661c883a315a52eab4ac705ca22b4b357e368ac91b8b8ac5332a596e9b"
+    },
+    {
+      "unit": "stage3_instance_full__val__launcher_logs",
+      "files": 48,
+      "directories": 27,
+      "symlinks": 0,
+      "source_bytes": 16442523,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__launcher_logs--0001.tar.gz",
+          "bytes": 2297824,
+          "sha256": "3e5a4fa0aa78413278df86965113d8939f8e702981919f4c4ab856e3ae546e42",
+          "manifest": "metadata/output_files/stage3_instance_full__val__launcher_logs--0001.jsonl.gz",
+          "manifest_sha256": "9d354c5f3cd5fd9983b53fe3626b031ebbef7812631cd147311b0eb2dca35d31",
+          "entries": 75,
+          "source_bytes": 16442523
+        }
+      ],
+      "paths_sha256": "3a0b3b47ba54933cc457a20a2453882e1054dbdb50d0632812a93bcf5413fdbd"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0000",
+      "files": 8180,
+      "directories": 685,
+      "symlinks": 0,
+      "source_bytes": 196373632,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0000--0001.tar.gz",
+          "bytes": 156137513,
+          "sha256": "97193ac5c2334693f247559e17d742441c7f951a7bfc77831e399eab1209053f",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0000--0001.jsonl.gz",
+          "manifest_sha256": "f243d41d501cd31e6cb98be6bdf4fd57c3b9f074ad8a3b41086cdff3281b5d9f",
+          "entries": 8865,
+          "source_bytes": 196373632
+        }
+      ],
+      "paths_sha256": "687c8ea589e1ec7776393e8187d12e7ba7912b613e8546f991bc6e3a8784d002"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0001",
+      "files": 8871,
+      "directories": 746,
+      "symlinks": 0,
+      "source_bytes": 212159117,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0001--0001.tar.gz",
+          "bytes": 164358449,
+          "sha256": "d60b2aa5d79c1563e77e9faadb37c3e5d4b1b4c7cd36e226cc609afc1fe06a59",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0001--0001.jsonl.gz",
+          "manifest_sha256": "b94bd2204b643be9f003b45fc5495e53ae6253e6fb153f6bdc496902bf81cf26",
+          "entries": 9617,
+          "source_bytes": 212159117
+        }
+      ],
+      "paths_sha256": "82e75480bf9e9aeb79b5fb45182b64081aff70452571177655549a1f30896798"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0002",
+      "files": 6946,
+      "directories": 584,
+      "symlinks": 0,
+      "source_bytes": 177859596,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0002--0001.tar.gz",
+          "bytes": 144880138,
+          "sha256": "5873a8c59cb54be71cda099368c9a1f83266a2b672c7cb6cffbe522c953fd6fa",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0002--0001.jsonl.gz",
+          "manifest_sha256": "121653c9b978bc144e87984391c570c93e6d143443e261af5e727d6c10714c64",
+          "entries": 7530,
+          "source_bytes": 177859596
+        }
+      ],
+      "paths_sha256": "b2c43a4290843e7ab8e7cb5bc7bfc904bdadffdad2e621a1fe47dd30f6998cdb"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0003",
+      "files": 9396,
+      "directories": 790,
+      "symlinks": 0,
+      "source_bytes": 222208995,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0003--0001.tar.gz",
+          "bytes": 180069780,
+          "sha256": "1b8bc7187f874de13f005b6778e0c72e0887a9a9e9d94cccfa112bea4f3e1286",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0003--0001.jsonl.gz",
+          "manifest_sha256": "98dc6760037f76bb00fa1aa8437a12418ea24ec14ec08e8ef3e3625021669a4a",
+          "entries": 10186,
+          "source_bytes": 222208995
+        }
+      ],
+      "paths_sha256": "6a336d11a158009d87f2ee2dcff095b14da83f497773f3070490c9259a8153a6"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0004",
+      "files": 6101,
+      "directories": 497,
+      "symlinks": 0,
+      "source_bytes": 112698779,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0004--0001.tar.gz",
+          "bytes": 85665258,
+          "sha256": "6d19fc5b352db8e4eae2952814d79ae3c63c5cdbfcf036708ae3d08b6c99de57",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0004--0001.jsonl.gz",
+          "manifest_sha256": "be41d3b47a29806bbb95e20611bf8972dbe5964a4297b37f0f4c42af53a3cf78",
+          "entries": 6598,
+          "source_bytes": 112698779
+        }
+      ],
+      "paths_sha256": "10535cb61352729097b3532e202b4a6a73e0b5ad766566c17d510ec9259f4f97"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0005",
+      "files": 7154,
+      "directories": 618,
+      "symlinks": 0,
+      "source_bytes": 144852128,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0005--0001.tar.gz",
+          "bytes": 113057816,
+          "sha256": "64daa44f2a731461147247f3b9b934a2da01606384e046a98e98561c2c04571f",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0005--0001.jsonl.gz",
+          "manifest_sha256": "80a5ef894667d20dc6db3300af9e516e3424a790ef5bf6bb91f64fda0adfbafc",
+          "entries": 7772,
+          "source_bytes": 144852128
+        }
+      ],
+      "paths_sha256": "e96c96e61b359441cdd0f065dde4732d6353510b443e8d37f9c69d74e29ab3c4"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0006",
+      "files": 8722,
+      "directories": 747,
+      "symlinks": 0,
+      "source_bytes": 165449394,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0006--0001.tar.gz",
+          "bytes": 125363637,
+          "sha256": "6179a171c0c6d27329d22ecbc22d643680716afc04a3e7973d1641627bace5eb",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0006--0001.jsonl.gz",
+          "manifest_sha256": "fde6dd01a8e4fd3901f1d53396aa7dfe727af269e8b0b182ba14497f8e287bda",
+          "entries": 9469,
+          "source_bytes": 165449394
+        }
+      ],
+      "paths_sha256": "e456583996c8857fa64d83c2f7adff75039a51f081db9f39f665a26f566f5477"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0007",
+      "files": 7583,
+      "directories": 602,
+      "symlinks": 0,
+      "source_bytes": 158880122,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0007--0001.tar.gz",
+          "bytes": 124630197,
+          "sha256": "da1814f6554b7725a5fd323eac802bdf92f957210995bacb73c65f1e253d2379",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0007--0001.jsonl.gz",
+          "manifest_sha256": "53740f84cb3d3c1da5b6cfc959f9d6f4a8dc37903a0e5756f537d52b7e81ad63",
+          "entries": 8185,
+          "source_bytes": 158880122
+        }
+      ],
+      "paths_sha256": "9dd11dcddb257b1c07ab82d41138517e97b8f117137f2d9d9f7214b245e6ddc9"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0008",
+      "files": 10412,
+      "directories": 810,
+      "symlinks": 0,
+      "source_bytes": 221544424,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0008--0001.tar.gz",
+          "bytes": 169961827,
+          "sha256": "5151c8db01e53b197a62261312feb2027812e131c03a8ff760a1e40fa7366799",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0008--0001.jsonl.gz",
+          "manifest_sha256": "dc92ef080b1384c5f270546da02b6a75e1742c49cee5f9f9983e4dccad9233e6",
+          "entries": 11222,
+          "source_bytes": 221544424
+        }
+      ],
+      "paths_sha256": "1c7e9ee04fa90bc764b5267a3c0172d0d3caa2751d3b0a4b2e6b5b987eba724b"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0009",
+      "files": 5925,
+      "directories": 492,
+      "symlinks": 0,
+      "source_bytes": 125947387,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0009--0001.tar.gz",
+          "bytes": 96735519,
+          "sha256": "62bb9a32ee4f9dc9769bd138b9d3efe82887c4dd576f927018d9694958438871",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0009--0001.jsonl.gz",
+          "manifest_sha256": "bf06cd1d1ea2f3f7e15dc3ba9a2827a6d309000f2c4ebb2173dd9b64ed05b7fe",
+          "entries": 6417,
+          "source_bytes": 125947387
+        }
+      ],
+      "paths_sha256": "629f6ecf9a78009b414081c4b430e5fea58868abdd9e7035faca6035d7382664"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0010",
+      "files": 9971,
+      "directories": 827,
+      "symlinks": 0,
+      "source_bytes": 251602778,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0010--0001.tar.gz",
+          "bytes": 200948233,
+          "sha256": "e34fe7d482f23dd556d94d83eae0f120b11150f5783d952bc357f2d723545e1c",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0010--0001.jsonl.gz",
+          "manifest_sha256": "75ed643dfd18a995a9922f767beac26e653683226a4963acfc9f677ef2b37128",
+          "entries": 10798,
+          "source_bytes": 251602778
+        }
+      ],
+      "paths_sha256": "00dc12831344f1d9c45e22aeeb08b512bc76940f9d548076ce36fb1f63e13e4e"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0011",
+      "files": 6860,
+      "directories": 567,
+      "symlinks": 0,
+      "source_bytes": 122601490,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0011--0001.tar.gz",
+          "bytes": 91865211,
+          "sha256": "5e14b644ab504a1ccd46efd8be94e9f4ad1efd586c5bc271421d716e45825285",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0011--0001.jsonl.gz",
+          "manifest_sha256": "17794ac917c54efbf615ebc6d751fbebcbb0f237554578e2dec3d07df1fce662",
+          "entries": 7427,
+          "source_bytes": 122601490
+        }
+      ],
+      "paths_sha256": "f9a657bba6a5557976b9c725522a4b40e2041c71e4c9af4a127397ef0bbc6f90"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0012",
+      "files": 10026,
+      "directories": 840,
+      "symlinks": 0,
+      "source_bytes": 220247239,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0012--0001.tar.gz",
+          "bytes": 172775101,
+          "sha256": "0760051de6a4f93f5fd3c040df377bbeeeb617b82fa47c958ca5a3bf5d8ea784",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0012--0001.jsonl.gz",
+          "manifest_sha256": "a676c4136afa30ffa46f4474d5484178d82a84f948b28da817343751a7e3913a",
+          "entries": 10866,
+          "source_bytes": 220247239
+        }
+      ],
+      "paths_sha256": "a5c1686c076967736ce63bc8f30b8e1f46105b126db144fe74f6b9dc45f0d1b1"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0013",
+      "files": 9559,
+      "directories": 820,
+      "symlinks": 0,
+      "source_bytes": 159703080,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0013--0001.tar.gz",
+          "bytes": 119411712,
+          "sha256": "5212ffa3283278aae96adc46ea6050b8c28e9c3988886c02427f63b9eb6d33be",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0013--0001.jsonl.gz",
+          "manifest_sha256": "f4ad8133c7f10e35d1282a01ac54c684426d1b380bad07f0dc35bc5a9450e7d2",
+          "entries": 10379,
+          "source_bytes": 159703080
+        }
+      ],
+      "paths_sha256": "06a7e97b959ca0b83360bb05974a57423f6739d46fbc6051d461eab1f2c48621"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0014",
+      "files": 4199,
+      "directories": 359,
+      "symlinks": 0,
+      "source_bytes": 96627033,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0014--0001.tar.gz",
+          "bytes": 74543286,
+          "sha256": "3b78d9a64e41dfd0a6fc4e1d26f928f9bef8ca3d03092ee8197fb6d0e72055a6",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0014--0001.jsonl.gz",
+          "manifest_sha256": "87289362060bd1a50b5a333284ef57d5bc75fed0b52eab2cdfc2cd6aadc655a9",
+          "entries": 4558,
+          "source_bytes": 96627033
+        }
+      ],
+      "paths_sha256": "4c4b6fb89fe945533140491fff3f1fcadb8c9e9d0b14e17f992a60b6899d2a3d"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0015",
+      "files": 8948,
+      "directories": 732,
+      "symlinks": 0,
+      "source_bytes": 191280495,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0015--0001.tar.gz",
+          "bytes": 149343495,
+          "sha256": "53c2290addd1ce2765c84064af27a45a67b496ef01a7350ef6f420d5771b54f9",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0015--0001.jsonl.gz",
+          "manifest_sha256": "d3f8887c55958d1956d29dd97650846e9a35ef54adf0200b8c5c3aaabc127087",
+          "entries": 9680,
+          "source_bytes": 191280495
+        }
+      ],
+      "paths_sha256": "999b56a873116e4d36ca45e78ad2d2f7dd1c103e980d443d4dd1d13e1cbb1ed0"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0016",
+      "files": 3926,
+      "directories": 315,
+      "symlinks": 0,
+      "source_bytes": 91387619,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0016--0001.tar.gz",
+          "bytes": 72181994,
+          "sha256": "5a4d93b1c2ebba1c491d2f78bad20d9c9faf18b8113a33c6163cb1b1b2134a18",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0016--0001.jsonl.gz",
+          "manifest_sha256": "cd3dd93b057bfc085971a3ecbd16cb9d3698a4245927a38391d7ddabfdf56977",
+          "entries": 4241,
+          "source_bytes": 91387619
+        }
+      ],
+      "paths_sha256": "644868cc17fef711ae8a48d3919fcd845acd48028f8613909f1603a11f7d8b92"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0017",
+      "files": 5781,
+      "directories": 480,
+      "symlinks": 0,
+      "source_bytes": 111230278,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0017--0001.tar.gz",
+          "bytes": 86781976,
+          "sha256": "e3d45b847ff32f881ce0a09dedd87551ecf6ed57b907e2726e95292d2e6b568e",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0017--0001.jsonl.gz",
+          "manifest_sha256": "f3035bee1567cae6bfb4487749d41710a57a2721c732aa151c7b1e15a6b90101",
+          "entries": 6261,
+          "source_bytes": 111230278
+        }
+      ],
+      "paths_sha256": "88dc63383ab80526f5be7799f8d1757fb57332e1c7a4e5ae32319a0084cf1a38"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0018",
+      "files": 4529,
+      "directories": 386,
+      "symlinks": 0,
+      "source_bytes": 79817383,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0018--0001.tar.gz",
+          "bytes": 57608413,
+          "sha256": "9e27b4ca5413c63876f914ca72f908da9b8eb0b898c90d00fb5d1b5f2a2d8612",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0018--0001.jsonl.gz",
+          "manifest_sha256": "3cc5b007fcaae92d0c9c0ad4bf767f0924f7fa0954647fdeccf3ac586404b97d",
+          "entries": 4915,
+          "source_bytes": 79817383
+        }
+      ],
+      "paths_sha256": "9479e5e7dbfebe9f334e3c062d42fb1e03dd7ad5bb5f884d4cf3f2656c58eb5e"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0019",
+      "files": 7627,
+      "directories": 670,
+      "symlinks": 0,
+      "source_bytes": 169461306,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0019--0001.tar.gz",
+          "bytes": 134147041,
+          "sha256": "bdceb4222333c8bb3b227384d986814b27c9fac6414f4097792a3d9c8a37513a",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0019--0001.jsonl.gz",
+          "manifest_sha256": "d2e22c4c395e35c1cdfbe96ade75af86cf0ae5fff94534640ef7d441be4df37e",
+          "entries": 8297,
+          "source_bytes": 169461306
+        }
+      ],
+      "paths_sha256": "cc45ecb58a3643a5dc4906037de673432940f0128e930a71dc7c19ad4f7145b1"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0020",
+      "files": 5430,
+      "directories": 474,
+      "symlinks": 0,
+      "source_bytes": 132371113,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0020--0001.tar.gz",
+          "bytes": 107699122,
+          "sha256": "d313f66370430d8f73d85a683f6357a6779520fa704f9c3a219e1ca95e394375",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0020--0001.jsonl.gz",
+          "manifest_sha256": "6e6adf3e6de22241ea4180995394941859c8447ac487f81f82d9111734d4ed28",
+          "entries": 5904,
+          "source_bytes": 132371113
+        }
+      ],
+      "paths_sha256": "77c78da79fbce4c1d1899e2a219ba34e2cf5fb162b33a5409e93b3286d8126da"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0021",
+      "files": 7725,
+      "directories": 680,
+      "symlinks": 0,
+      "source_bytes": 190463664,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0021--0001.tar.gz",
+          "bytes": 151497877,
+          "sha256": "12392b7dfaef014320bcbab9304e96eb30d506279c6b14c5f42220b68fb0dc6d",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0021--0001.jsonl.gz",
+          "manifest_sha256": "68aa177126b15d45a994b5161705e4e59b0d8cd2edd63bd6acac9d5c32dfa8aa",
+          "entries": 8405,
+          "source_bytes": 190463664
+        }
+      ],
+      "paths_sha256": "9e5bd9dea5f5fb59c9bb00d8450d791b18485fdfa3c5148d68ecc017fa428b98"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0022",
+      "files": 9514,
+      "directories": 840,
+      "symlinks": 0,
+      "source_bytes": 204355134,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0022--0001.tar.gz",
+          "bytes": 159653446,
+          "sha256": "468e59b7119e9ce368dbc79e077e065c9d1b379f1a785f682ab5ba8427a46341",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0022--0001.jsonl.gz",
+          "manifest_sha256": "c02c2007f9e19ccd157295211c66e7de0de8f5e5656655cd9603320f6ba5ba7e",
+          "entries": 10354,
+          "source_bytes": 204355134
+        }
+      ],
+      "paths_sha256": "651e67d1c56db5c283907fa26310f535d833cecb3e8ed0a28c1385dc5502575b"
+    },
+    {
+      "unit": "stage3_instance_full__val__shards__rank_0023",
+      "files": 4819,
+      "directories": 391,
+      "symlinks": 0,
+      "source_bytes": 90158324,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__shards__rank_0023--0001.tar.gz",
+          "bytes": 70095138,
+          "sha256": "07ae1b28a6b690b1b0f9ccbe593ac16502a3d5043a7bbfcf7a52755b2389937c",
+          "manifest": "metadata/output_files/stage3_instance_full__val__shards__rank_0023--0001.jsonl.gz",
+          "manifest_sha256": "4c08a393230b1a4d32300f2b7fc29da5d59d16135919a7d6f5dce543693fa426",
+          "entries": 5210,
+          "source_bytes": 90158324
+        }
+      ],
+      "paths_sha256": "9d682f7ce968894d1e77b1d8cd19f88cbe1ec747b6a82a8611162feee83b3a07"
+    },
+    {
+      "unit": "stage3_instance_full__val__summary.json",
+      "files": 1,
+      "directories": 0,
+      "symlinks": 0,
+      "source_bytes": 1727,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_full__val__summary.json--0001.tar.gz",
+          "bytes": 1217,
+          "sha256": "41ac63657d4fffc01b61c2daa14de76440510bebd0d7d511c2941a4f7090edbe",
+          "manifest": "metadata/output_files/stage3_instance_full__val__summary.json--0001.jsonl.gz",
+          "manifest_sha256": "4b34d6df46a2501ebd54e91c4a845b1f8d57d3eb6f13397b674118e594a23db3",
+          "entries": 1,
+          "source_bytes": 1727
+        }
+      ],
+      "paths_sha256": "90992eb3a3d53dc64f05cae51c5df7b9fcab90366f7e49c46bcff48210ea00da"
+    },
+    {
+      "unit": "stage3_instance_pilot",
+      "files": 2729,
+      "directories": 247,
+      "symlinks": 0,
+      "source_bytes": 202297804,
+      "archives": [
+        {
+          "path": "data/generated_outputs/stage3_instance_pilot--0001.tar.gz",
+          "bytes": 187391810,
+          "sha256": "5aad66d98bd8d3f6f12f1a625b97321ffd6fda891337f5e50273eedcca4f6ba7",
+          "manifest": "metadata/output_files/stage3_instance_pilot--0001.jsonl.gz",
+          "manifest_sha256": "878031adbd59260ae795026bcdeba815f9a5a73f01073d22ccafa87b677a77f7",
+          "entries": 2976,
+          "source_bytes": 202297804
+        }
+      ],
+      "paths_sha256": "29ef8477283852f1652e09f67db5dcd58461c5141c2dd70186ce5a5e34769eff"
+    }
+  ]
+}

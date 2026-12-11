@@ -1,1 +1,3 @@
 data/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+data/generated_outputs/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+metadata/output_files/*.jsonl.gz filter=lfs diff=lfs merge=lfs -text

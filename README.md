@@ -1,6 +1,6 @@
 # DAtaset-produce
 
-完整的数据生成工程源文件，以及 Drivor-Steervit `MODEL=lang_inst` 使用的全量 Stage-3 实例文本和逐句定位标签。
+完整的数据生成工程源文件、工程内全部 outputs 生成结果，以及 Drivor-Steervit `MODEL=lang_inst` 使用的全量 Stage-3 实例文本和逐句定位标签。
 
 ## 源代码完整性
 
@@ -43,8 +43,29 @@ DrivoR-main/scripts/data_generation/stage3_instance/
 
 其中 `plan_items.py` 用 GT/地图与相机标定确定物体、位置和定位标签，`describe.py` 用 Qwen-Drive 识别裁剪图的颜色和类型，`instance_policy.py` 组装短句，`build_dataset.py` 和 `merge.py` 写出最终数据。原项目说明见 `DrivoR-main/docs/stage3_instance.md`。
 
-## 当前打包范围
+## 工程内完整生成结果（含中间结果）
 
-本包的数据是完整 Stage-3 最终训练数据。原始 NAVSIM 图片、日志、地图、Qwen/DINOv2/RoBERTa 模型权重，以及源工程其他 outputs 中的中间缓存、裁剪图、审查图和 launcher 日志不在上述四个压缩包中；这些内容的全量上传范围尚待单独确认。来源路径保留在清单中，不把机器路径或 LFS 指针当作已上传的原始数据。
+`data/generated_outputs/` 保存原项目 `outputs/` 的完整分片，包含 Stage-1、Stage-2、Stage-3 全量及试运行结果。包括原始文本索引、场景上下文、GT 准备结果、裁剪图、计划、定位掩码、Qwen 回答、实例审查图、配置和日志；原文件内容和路径不改写。
+
+约 35 GiB 的 `outputs/stage3_instance_full/` 目录已纳入此范围。35 GiB 是原目录的磁盘占用；准确文件数、逻辑字节数及分片校验值见 `metadata/generated_outputs_manifest.json`，逐文件校验清单见 `metadata/output_files/`。每个分片最多包含约 512 MiB 原始文件内容或 20000 个目录项，便于逐片校验、断点重传及部分恢复。
+
+完整恢复到原项目结构：
+
+```bash
+python scripts/unpack_generated_outputs.py
+# 恢复位置：DrivoR-main/outputs/
+```
+
+仅校验而不解压：
+
+```bash
+python scripts/unpack_generated_outputs.py --verify-only
+```
+
+可用 `--destination /path/to/export` 指定恢复根目录，用 `--unit UNIT_NAME` 选择清单中某个单元。最终训练数据还单独提供上述三个便于迁移的 train/val/test 包；它们与完整生成结果中的最终数据有所重复，以便直接用于训练。
+
+## 排除范围和凭据
+
+按要求不上传工程外的 NAVSIM 原始图片、原始日志、地图等数据集文件，也不上传工程外引用的预训练模型权重。打包不跟随软链接读取外部数据；清单保留软链接本身及目标路径。
 
 GitHub 私钥与其他凭据保存在仓库目录之外，不随代码提交。

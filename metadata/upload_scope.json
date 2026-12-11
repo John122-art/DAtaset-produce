@@ -1,0 +1,15 @@
+{
+  "project_source_complete": true,
+  "project_outputs_complete": true,
+  "external_navsim_included": false,
+  "external_model_weights_included": false,
+  "original_source_regular_files": 1821,
+  "original_source_symlinks": 1,
+  "output_regular_files": 2101091,
+  "output_symlinks": 2,
+  "output_source_bytes": 54176012019,
+  "output_archives": 204,
+  "output_archive_bytes": 30879059908,
+  "verification": "Every archived file checked against per-file SHA-256; all source files verified",
+  "credentials_committed": false
+}
